@@ -1,0 +1,20 @@
+@Image1 — exact appearance of the Villager: brown robe, arms folded together in front of its chest, big head with a long nose, one unibrow and green eyes, flat pixel textures. Preserve the exact character design throughout the entire video, rendered as a physically real object in the real world. It is 1.95 metres tall.
+@Image2 — exact appearance of the emeralds: real cut emerald gemstones in the tall pointed octagon shape shown, deep translucent green, glossy facets, about 4 cm tall. They are real gemstones, not cubes.
+FORMAT: 10 seconds / ONE CONTINUOUS SHOT / 4:3 aspect ratio / 30 FPS.
+STYLE: Authentic amateur home video recorded on an early-2000s consumer MiniDV camcorder. Low-resolution digital footage, visible compression artifacts, digital noise, slightly washed-out colors, imperfect white balance, natural motion blur, limited dynamic range and occasional exposure fluctuations. Raw, unpolished documentary realism. Absolutely no modern cinematic aesthetic.
+CAMERA: Entirely handheld. Natural human camera shake, imperfect framing, abrupt manual zooms and spontaneous camera reactions. No stabilization, no robotic movement.
+ENVIRONMENT: A supermarket checkout under flat fluorescent light. Conveyor belt, card terminal, a metal counter, shelves of snacks behind.
+CHARACTERS: @Image1 stands at the checkout with its arms folded and a loaf of bread on the belt, its face turned toward the cashier in three-quarter view. A tired cashier, a real woman in her forties in a store polo shirt, stands behind the counter.
+MOOD: A customer who pays the only way it knows.
+TIMELINE:
+[0:00–0:03]
+The camera is held by the next customer in line, at a slight diagonal so the creature's face is visible in profile. Their shopping basket is in the near foreground. The cashier scans the bread with a beep and points at the card terminal.
+[0:03–0:06]
+The creature leans forward. Three emeralds from @Image2 drop from its folded arms onto the metal counter, bounce and clatter to a stop, catching the light. The camera makes an abrupt zoom toward the emeralds.
+[0:06–0:10]
+The cashier picks up one emerald, holds it up to the light and squints at it, then looks slowly up at the creature. The creature makes one low "hmm" and nods once. The camera whip-pans to the cashier's face as she sighs and drops the emeralds into the cash drawer.
+LOGIC RULES: The arms stay folded together the whole time; it never holds a card or cash. Exactly three emeralds, always the shape from @Image2. The cashier is a real human woman. Only one creature.
+SOUND: Supermarket ambience, the scanner beep, three gems clattering on metal, one low "hmm", the cash drawer closing. Authentic low-quality early-2000s camcorder microphone audio.
+No dialogue. No music, no melodies, no background score. Only natural diegetic sounds.
+No character looking directly into the camera. No cuts. No slow motion. No cartoon rendering.
+Stable character appearance throughout. No morphing. No deformation.

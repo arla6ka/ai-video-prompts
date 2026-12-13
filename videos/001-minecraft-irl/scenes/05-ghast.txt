@@ -1,0 +1,48 @@
+REFERENCES
+@Image1 — Exact appearance reference for the Ghast. Preserve 100% of its look: big white cube body with a sad face and nine straight white tentacles hanging below, flat pixel textures, colours and every distinctive visual detail.
+The Ghast's cube is as big as a house.
+There is exactly one Ghast in the scene.
+FORMAT
+10 seconds. 4:3 aspect ratio. Ultra-photorealistic live-action footage.
+ONE CONTINUOUS SHOT. No cuts or transitions.
+STYLE
+Candid early-2000s MiniDV camcorder home video. Low resolution, edge-sharpening halos, oversaturated colors, blown-out highlights, crushed blacks, a slightly greenish auto white balance and faint chroma noise.
+Raw, authentic handheld footage, as if a neighbour on a front porch is filming.
+Natural handheld shake, imperfect framing with a slight horizon tilt, spontaneous camera reactions, abrupt handheld zooms, slight autofocus hunting and realistic motion blur.
+No stabilization, no cinematic tracking movements, no artificial slow motion.
+COLOR
+Warm dusk, orange sky, realistic skin tones, natural shadows and slightly imperfect camera exposure.
+No cinematic color grading.
+ENVIRONMENT
+A quiet suburban street at dusk. Houses with lawns. A silver sedan parked in a driveway across the street.
+A middle-aged man in a bathrobe waters his front lawn with a garden hose.
+The Ghast from @Image1 floats above the roofs across the street, its nine tentacles hanging below.
+CAMERA POSITION — CRITICAL
+The camera is held by a neighbour standing on a front porch across the street.
+The wooden porch railing remains visible in the near foreground.
+All zooms are performed from the porch.
+The camera NEVER leaves the porch.
+TIMELINE
+[0:00–3:00]
+The man waters his lawn. The Ghast floats slowly over the roof across the street with its eyes closed.
+[3:00–6:00]
+The Ghast opens its eyes and mouth, lets out a high crying screech and shoots one fireball of real orange fire and black smoke down at the silver sedan.
+The fireball hits the sedan. A real explosion of fire and black smoke flips the car onto its roof, burning.
+The camera reacts with a spontaneous handheld shake and a brief startled zoom.
+[6:00–10:00]
+The man in the bathrobe does not run. He calmly turns the garden hose toward the burning car and sprays it, standing still.
+The Ghast drifts slowly away over the roofs.
+AUDIO
+Only natural sounds of visible actions and the location.
+Evening suburban ambience, the garden hose hissing, a high crying Ghast screech, the whoosh of the fireball, one heavy explosion, metal crashing, crackling fire.
+No music. No dialogue. No voiceover.
+CONSTRAINTS
+The entire video must be filmed handheld.
+ONE CONTINUOUS SHOT.
+Only one fireball. The sedan lands upside down and stays upside down.
+The man never runs.
+The porch railing must remain visible in the foreground.
+The Ghast keeps exactly the same size and look from @Image1 for the whole shot.
+No additional Ghasts, no subtitles.
+Realistic anatomy, object physics and physical interactions.
+No morphing. No deformation.
