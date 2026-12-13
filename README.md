@@ -2,7 +2,7 @@
 
 Every prompt behind the AI videos on Instagram [@arlan.creatives](https://instagram.com/arlan.creatives). Character sheets, scene prompts, the models used. Copy them, remix them.
 
-Came from a DM? Tap the video below.
+Came from a DM? Newest video is at the top.
 
 | # | Video | Models |
 |-|-|-|
