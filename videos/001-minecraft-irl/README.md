@@ -8,7 +8,7 @@ Minecraft mobs filmed like early-2000s camcorder home video. Five 10-second shot
 2. **Video.** Give the sheet to the video model as `@Image1` with the scene prompt. 10 s, 4:3.
    - Creeper, Iron Golem, Enderman, Villager: **MAGI-2** reference-to-video on fal (`sand-ai/magi-2/reference-to-video`).
    - Ghast: **Seedance 2.5** (480p, audio on).
-3. **Edit.** Cut 1 to 2 second beats from each clip, keep the native camcorder audio, no music.
+3. **Edit.** Cut 1 to 2 second beats from each clip, keep the music running from the first frame. Song: Meyhem Lauren & Action Bronson, "Black Pinot".
 
 The sheet prompts are generic. Swap the description after "the uploaded reference image:" and they work for any blocky character.
 
@@ -31,48 +31,50 @@ Tips that made the difference:
 ### 01-creeper
 
 ```text
-@Image1 — exact appearance of the Creeper: green body with NO arms, four short square legs, square head with the black frowning face, flat green pixel textures. Preserve the exact character design throughout the entire video, rendered as a physically real object in the real world. It is 1.70 metres tall, its head level with the young man's shoulders.
+@Image1 — exact appearance of the Creeper: green body with NO arms, four short square legs, square head with the black frowning face, flat green pixel textures. Preserve the exact character design throughout the entire video, rendered as a heavy, physically real object in the real world with real weight, real shadows and real reflections in the puddles. It is 1.70 metres tall, its head level with the young man's shoulders.
 FORMAT: 10 seconds / ONE CONTINUOUS SHOT / 4:3 aspect ratio / 30 FPS.
 STYLE: Authentic amateur home video recorded on an early-2000s consumer MiniDV camcorder. Low-resolution digital footage, visible compression artifacts, digital noise, slightly washed-out colors, imperfect white balance, natural motion blur, limited dynamic range and occasional exposure fluctuations. Raw, unpolished documentary realism. Absolutely no modern cinematic aesthetic.
 CAMERA: Entirely handheld. Natural human camera shake, imperfect framing, abrupt manual zooms and spontaneous camera reactions. No stabilization, no robotic movement.
-ENVIRONMENT: A narrow urban alley between brick buildings on an overcast day. Wet asphalt with puddles. The brick wall on the RIGHT side of the alley is covered in a big colourful graffiti piece.
-CHARACTERS: A young man in a black hoodie stands at the RIGHT wall, spray-painting the graffiti, his back to the alley. @Image1 stands far down the alley, ten metres behind him.
+ENVIRONMENT: A narrow urban alley between brick buildings on an overcast, drizzly day. Wet asphalt with puddles. The brick wall on the RIGHT side of the alley is covered in a big colourful graffiti piece.
+CHARACTERS: A young man in a black hoodie stands at the RIGHT wall, spray-painting, his back to the alley. @Image1 stands far down the alley.
 MOOD: A quiet afternoon that goes wrong in one second.
 TIMELINE:
-[0:00–0:03]
-The camera films from behind the corner of a building at the alley entrance, looking down the alley at a slight diagonal. The corner of the brick wall is visible in the near left foreground. The young man paints on the right wall. Far behind him the creature walks slowly toward him along the right wall.
-[0:03–0:06]
-The creature stops right behind the young man, against the same right wall, and hisses quietly. Its body flashes white twice. The young man stops spraying and turns his head. The camera makes an abrupt zoom toward the creature.
+[0:00–0:04]
+The camera films from behind the corner of a building at the alley entrance, at a slight diagonal. The corner of the brick wall is visible in the near left foreground. The young man paints. Far behind him the creature shuffles toward him along the right wall: its four short legs take small, quick, heavy steps, its body sways slightly side to side, its feet splash in the puddles and leave wet prints. The camera makes a slow, unsteady zoom toward it.
+[0:04–0:06]
+The creature stops right behind the young man and hisses. Its body swells a little and flashes white twice. The young man freezes, spray can still in his raised hand, and slowly turns his head.
 [0:06–0:10]
-The creature explodes in one bright flash exactly where it stands, against the right wall behind the young man. The camera jolts. Dust fills the alley and settles. The young man sits on the ground on the right side of the alley, covered in grey dust, unhurt, staring at a big round hole blown into the right wall right next to him, through his graffiti. The camera makes a quick zoom toward the hole.
-LOGIC RULES: Everything happens at the right wall: the painting, the explosion, the hole. The young man stays on the right side of the alley for the whole shot. The hole appears exactly where the creature exploded. The creature explodes exactly once and is gone after it. Only one creature. It never has arms. The camera never walks into the alley.
-SOUND: Spray can hissing, slow footsteps on wet asphalt, a quiet fuse-like hiss, one loud boom, bricks and debris clattering, the young man coughing, distant traffic. Authentic low-quality early-2000s camcorder microphone audio.
+The explosion is a real demolition blast, not a movie fireball: one blinding white flash, a hard shockwave that ripples the puddles and shakes the camera, then a thick grey cloud of brick dust and concrete powder rolling down the alley. Real bricks and chunks of mortar fly out and bounce and skid across the wet asphalt with real weight. Small green blocky pieces of the creature scatter among them. A car alarm starts in the distance. Pigeons burst off the rooftops.
+The young man is thrown sideways off his feet and lands hard on the wet asphalt against the right wall, rolls once and stays down, coughing, covered in grey dust, unhurt. The camera operator flinches, the picture jerks and drops for a moment, then lifts back up and zooms shakily into the dust: a big round hole has been blown through the right wall, right where the creature stood, through the graffiti.
+LOGIC RULES: Everything happens at the right wall. The young man stays on the right side of the alley. The hole appears exactly where the creature exploded. The creature explodes exactly once and is gone after it. Only one creature. It never has arms. The camera never walks into the alley. All motion obeys real weight and gravity.
+SOUND: Spray can hissing, drizzle, small heavy footsteps splashing, a fuse-like hiss, one deep concussive boom that clips the camera microphone, bricks clattering, a distant car alarm, pigeons flapping, the young man coughing. Authentic low-quality early-2000s camcorder microphone audio.
 No dialogue. No music, no melodies, no background score. Only natural diegetic sounds.
-No character looking directly into the camera. No cuts. No slow motion. No cartoon rendering.
+No character looking directly into the camera. No cuts. No slow motion. No cartoon rendering. No fireball.
 Stable character appearance throughout. No morphing. No deformation.
 ```
 
 ### 02-golem
 
 ```text
-@Image1 — exact appearance of the Iron Golem: blocky grey iron body, long nose, red eyes, very long arms reaching its knees, green vines, flat pixel textures. Preserve the exact character design throughout the entire video, rendered as a heavy, physically real iron object in the real world. It is 2.70 metres tall and extremely heavy.
+@Image1 — exact appearance of the Iron Golem: blocky grey iron body, long nose, red eyes, very long arms reaching its knees, green vines, flat pixel textures. Preserve the exact character design throughout the entire video, rendered as a physically real iron object in the real world that weighs about 1,000 kilograms. It is 2.70 metres tall.
 FORMAT: 10 seconds / ONE CONTINUOUS SHOT / 4:3 aspect ratio / 30 FPS.
 STYLE: Authentic amateur home video recorded on an early-2000s consumer MiniDV camcorder. Low-resolution digital footage, visible compression artifacts, digital noise, slightly washed-out colors, imperfect white balance, natural motion blur, limited dynamic range and occasional exposure fluctuations. Raw, unpolished documentary realism. Absolutely no modern cinematic aesthetic.
 CAMERA: Entirely handheld. Natural human camera shake, imperfect framing, abrupt manual zooms and spontaneous camera reactions. No stabilization, no robotic movement.
-ENVIRONMENT: An outdoor public basketball court in a city park in late-afternoon sun. Cracked asphalt, faded lines, one hoop on a metal pole with a white backboard, an orange rim and a worn white net.
+ENVIRONMENT: An outdoor public basketball court in a city park in late-afternoon sun. Cracked asphalt, faded lines, one hoop on a metal pole with a glass backboard, an orange rim and a worn white net.
 CHARACTERS: @Image1 holds a basketball in both hands at the three-point line. Four teenagers in t-shirts and shorts stand on the court.
 MOOD: Teenagers who just let the wrong player into their pickup game.
 TIMELINE:
 [0:00–0:03]
-The camera films from a bench outside the court, through the chain-link fence, at a slight diagonal, with the creature and the hoop both in frame. The creature runs toward the hoop holding the ball in both hands. Every heavy step makes the asphalt crack and the ball shake.
-[0:03–0:06]
-Still holding the ball, the creature jumps and slams the ball down through the rim with both hands, then hangs on the rim with its full iron weight. The camera makes an abrupt zoom toward the hoop.
-[0:06–0:10]
-Under its weight the rim bends, the backboard glass shatters and the whole pole bends forward and crashes down onto the court with the creature. The ball bounces away. The creature stands up holding the torn rim with the net still attached. The camera crash-zooms toward the fallen hoop. The teenagers stand frozen.
-LOGIC RULES: The creature holds the ball the whole time until the dunk: it never throws or shoots it. It jumps with the ball in its hands and pushes it through the rim itself. Only one ball, one hoop, one creature. The hoop breaks only once, only after the dunk, only because of the creature's weight. The camera stays behind the fence.
-SOUND: Heavy metal footsteps, asphalt cracking, the ball through the net, metal creaking, glass shattering, a huge metal crash, the chain-link fence rattling, birds. Authentic low-quality early-2000s camcorder microphone audio.
+The camera films from a bench outside the court, through the chain-link fence, at a slight diagonal, with the creature and the hoop in frame. The creature runs at the hoop holding the ball in both hands, heavy steps cracking the asphalt. It jumps and slams the ball down through the rim with both hands and hangs on the rim.
+[0:03–0:07]
+Still hanging on the rim, its full iron weight pulls the hoop down: the pole creaks and bends forward, slowly at first, then faster, and the creature falls together with the whole hoop, still holding the rim, all the way to the ground. It crashes onto the asphalt with the backboard and pole on top of it. The backboard glass shatters, dust and asphalt chips jump, the ground shakes.
+The camera tilts down and follows it all the way down, zooming in abruptly on the crash.
+[0:07–0:10]
+The creature lies on the ground under the bent pole for a moment, then pushes the backboard off and sits up, still holding the torn rim with the net attached. The ball rolls away. The teenagers stand frozen.
+LOGIC RULES: The creature holds the ball until the dunk; it never throws it. It never lets go of the rim while falling: the hoop and the creature fall together in one continuous motion. Only one ball, one hoop, one creature. The camera stays behind the fence.
+SOUND: Heavy metal footsteps, asphalt cracking, the ball through the net, a long metal creak, glass shattering, a huge metal crash, the chain-link fence rattling, birds. Authentic low-quality early-2000s camcorder microphone audio.
 No dialogue. No music, no melodies, no background score. Only natural diegetic sounds.
-No character looking directly into the camera. No cuts. No slow motion. No cartoon rendering.
+No character looking directly into the camera. No cuts. No slow motion. No cartoon rendering. No fireball.
 Stable character appearance throughout. No morphing. No deformation.
 ```
 

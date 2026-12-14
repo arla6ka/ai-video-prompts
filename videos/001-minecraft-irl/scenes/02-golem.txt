@@ -1,19 +1,20 @@
-@Image1 — exact appearance of the Iron Golem: blocky grey iron body, long nose, red eyes, very long arms reaching its knees, green vines, flat pixel textures. Preserve the exact character design throughout the entire video, rendered as a heavy, physically real iron object in the real world. It is 2.70 metres tall and extremely heavy.
+@Image1 — exact appearance of the Iron Golem: blocky grey iron body, long nose, red eyes, very long arms reaching its knees, green vines, flat pixel textures. Preserve the exact character design throughout the entire video, rendered as a physically real iron object in the real world that weighs about 1,000 kilograms. It is 2.70 metres tall.
 FORMAT: 10 seconds / ONE CONTINUOUS SHOT / 4:3 aspect ratio / 30 FPS.
 STYLE: Authentic amateur home video recorded on an early-2000s consumer MiniDV camcorder. Low-resolution digital footage, visible compression artifacts, digital noise, slightly washed-out colors, imperfect white balance, natural motion blur, limited dynamic range and occasional exposure fluctuations. Raw, unpolished documentary realism. Absolutely no modern cinematic aesthetic.
 CAMERA: Entirely handheld. Natural human camera shake, imperfect framing, abrupt manual zooms and spontaneous camera reactions. No stabilization, no robotic movement.
-ENVIRONMENT: An outdoor public basketball court in a city park in late-afternoon sun. Cracked asphalt, faded lines, one hoop on a metal pole with a white backboard, an orange rim and a worn white net.
+ENVIRONMENT: An outdoor public basketball court in a city park in late-afternoon sun. Cracked asphalt, faded lines, one hoop on a metal pole with a glass backboard, an orange rim and a worn white net.
 CHARACTERS: @Image1 holds a basketball in both hands at the three-point line. Four teenagers in t-shirts and shorts stand on the court.
 MOOD: Teenagers who just let the wrong player into their pickup game.
 TIMELINE:
 [0:00–0:03]
-The camera films from a bench outside the court, through the chain-link fence, at a slight diagonal, with the creature and the hoop both in frame. The creature runs toward the hoop holding the ball in both hands. Every heavy step makes the asphalt crack and the ball shake.
-[0:03–0:06]
-Still holding the ball, the creature jumps and slams the ball down through the rim with both hands, then hangs on the rim with its full iron weight. The camera makes an abrupt zoom toward the hoop.
-[0:06–0:10]
-Under its weight the rim bends, the backboard glass shatters and the whole pole bends forward and crashes down onto the court with the creature. The ball bounces away. The creature stands up holding the torn rim with the net still attached. The camera crash-zooms toward the fallen hoop. The teenagers stand frozen.
-LOGIC RULES: The creature holds the ball the whole time until the dunk: it never throws or shoots it. It jumps with the ball in its hands and pushes it through the rim itself. Only one ball, one hoop, one creature. The hoop breaks only once, only after the dunk, only because of the creature's weight. The camera stays behind the fence.
-SOUND: Heavy metal footsteps, asphalt cracking, the ball through the net, metal creaking, glass shattering, a huge metal crash, the chain-link fence rattling, birds. Authentic low-quality early-2000s camcorder microphone audio.
+The camera films from a bench outside the court, through the chain-link fence, at a slight diagonal, with the creature and the hoop in frame. The creature runs at the hoop holding the ball in both hands, heavy steps cracking the asphalt. It jumps and slams the ball down through the rim with both hands and hangs on the rim.
+[0:03–0:07]
+Still hanging on the rim, its full iron weight pulls the hoop down: the pole creaks and bends forward, slowly at first, then faster, and the creature falls together with the whole hoop, still holding the rim, all the way to the ground. It crashes onto the asphalt with the backboard and pole on top of it. The backboard glass shatters, dust and asphalt chips jump, the ground shakes.
+The camera tilts down and follows it all the way down, zooming in abruptly on the crash.
+[0:07–0:10]
+The creature lies on the ground under the bent pole for a moment, then pushes the backboard off and sits up, still holding the torn rim with the net attached. The ball rolls away. The teenagers stand frozen.
+LOGIC RULES: The creature holds the ball until the dunk; it never throws it. It never lets go of the rim while falling: the hoop and the creature fall together in one continuous motion. Only one ball, one hoop, one creature. The camera stays behind the fence.
+SOUND: Heavy metal footsteps, asphalt cracking, the ball through the net, a long metal creak, glass shattering, a huge metal crash, the chain-link fence rattling, birds. Authentic low-quality early-2000s camcorder microphone audio.
 No dialogue. No music, no melodies, no background score. Only natural diegetic sounds.
-No character looking directly into the camera. No cuts. No slow motion. No cartoon rendering.
+No character looking directly into the camera. No cuts. No slow motion. No cartoon rendering. No fireball.
 Stable character appearance throughout. No morphing. No deformation.
