@@ -1,0 +1,20 @@
+@Image1 — exact appearance of a GTA San Andreas pedestrian: plain brown sweater, baggy grey jeans, tan shoes, short dark hair, low-polygon blocky game look with flat low-resolution textures. Preserve this exact game look throughout the entire video, as a physically real person-sized character in the real world.
+@Image2 — exact appearance of CJ from GTA San Andreas: shaved head, white tank top, light blue jeans, brown belt, the same low-polygon blocky game look with flat textures. Preserve this exact game look throughout the entire video.
+STYLE: Authentic amateur home video recorded on an early-2000s consumer MiniDV camcorder. Low-resolution digital footage, visible compression artifacts, digital noise, slightly washed-out colors, imperfect white balance, natural motion blur, limited dynamic range and occasional exposure fluctuations. Raw, unpolished documentary realism. Absolutely no modern cinematic aesthetic.
+CAMERA: Entirely handheld. Natural human camera shake, imperfect framing, abrupt manual zooms and spontaneous camera reactions. No stabilization, no robotic movement.
+FORMAT: 10 seconds / ONE CONTINUOUS SHOT / 4:3 aspect ratio / 30 FPS.
+ENVIRONMENT: A sunny palm-lined street in Los Angeles at noon. Sidewalk, storefronts, a yellow taxi with a roof light.
+CHARACTERS: @Image1 holds a folder of printed CVs on his way to a job interview. @Image2 comes running down the sidewalk. A taxi driver.
+MOOD: The worst start to a job-hunting day.
+TIMELINE:
+[0:00–0:03]
+A tourist films from across the sidewalk at a slight diagonal. @Image1 raises his arm and waves down a yellow taxi; it pulls over at the curb and he gets into the back seat with his folder.
+[0:03–0:06]
+Immediately @Image2 runs up, opens the back door and pulls @Image1 out by the collar in one quick move. @Image1 lands sitting on the sidewalk, unhurt, and his CVs scatter into the air. @Image2 jumps into the back seat and slams the door. The camera makes an abrupt zoom toward the taxi.
+[0:06–0:10]
+The taxi drives off with @Image2 inside. @Image1 sits on the curb surrounded by fluttering papers, slowly stands up, dusts himself off and starts collecting his CVs. The camera whips after the taxi turning the corner.
+LOGIC RULES: Comedy, nobody gets hurt: he lands softly on his bottom and gets up fine. No weapons, no punches. Both characters keep the exact low-polygon GTA San Andreas look the whole time while the street, the taxi and the light are real. Only one taxi.
+SOUND: Street traffic, a taxi brake squeak, a car door opening, a thud on the sidewalk, papers fluttering, a door slam, the taxi engine driving off. Authentic low-quality early-2000s camcorder microphone audio.
+No dialogue. No music, no melodies, no background score. Only natural diegetic sounds.
+No character looking directly into the camera. No cuts. No slow motion. No cartoon rendering of the real world. No text, no game interface, no logos.
+Stable character appearance throughout. No morphing. No deformation.

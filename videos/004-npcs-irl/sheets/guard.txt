@@ -1,0 +1,17 @@
+Create a highly consistent professional character reference sheet based exclusively on the character in the uploaded reference image: a Whiterun city guard from The Elder Scrolls V: Skyrim: full-face iron helmet with narrow eye slits, a mustard-yellow hooded tabard over chainmail and leather armour, leather gloves and boots, a round wooden shield on his back.
+Preserve the exact Skyrim game look: the same helmet shape, yellow tabard colour, armour pieces and proportions as in the image. Game-render materials exactly like the game, slightly worn. No sword drawn.
+Do not redesign or beautify the character.
+Do not create different versions of the same character.
+The entire sheet must depict ONE consistent individual. Create a clean studio character sheet containing:
+1. full-body front view;
+2. full-body three-quarter view;
+3. full-body side profile;
+4. full-body back view;
+5. large three-quarter close-up of the head;
+6. frontal close-up of the head;
+7. hands detail;
+8. feet detail.
+Keep proportions identical across all views.
+Use a simple neutral grey studio background with soft even lighting.
+No cinematic environment. No dramatic shadows. No props. No text labels. No captions. No numbers. No logos. No additional characters. No duplicate characters inside individual panels.
+The result should look like a professional film-production character reference board designed for visual continuity and AI video generation.

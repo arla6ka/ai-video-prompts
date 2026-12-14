@@ -1,0 +1,17 @@
+Create a highly consistent professional character reference sheet based exclusively on the character in the uploaded reference image: Toad from Super Mario: a small mushroom person about 1 metre tall, a big white mushroom cap with large red spots, a round beige face with small black eyes, a blue vest with yellow trim, white puffy shorts and brown shoes.
+Preserve the exact Nintendo game look: the same smooth stylized 3D shapes, proportions, colours and face as in the image. Clean stylized materials exactly like the game. Do not make him photorealistic.
+Do not redesign or beautify the character.
+Do not create different versions of the same character.
+The entire sheet must depict ONE consistent individual. Create a clean studio character sheet containing:
+1. full-body front view;
+2. full-body three-quarter view;
+3. full-body side profile;
+4. full-body back view;
+5. large three-quarter close-up of the head;
+6. frontal close-up of the head;
+7. hands detail;
+8. feet detail.
+Keep proportions identical across all views.
+Use a simple neutral grey studio background with soft even lighting.
+No cinematic environment. No dramatic shadows. No props. No text labels. No captions. No numbers. No logos. No additional characters. No duplicate characters inside individual panels.
+The result should look like a professional film-production character reference board designed for visual continuity and AI video generation.
