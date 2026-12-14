@@ -1,0 +1,17 @@
+Create a highly consistent professional character reference sheet based exclusively on the character in the uploaded reference image: Jonesy, the default Fortnite soldier: blond swept hair, camo tank top with a scarf, fingerless gloves, cargo pants.
+Preserve the exact Fortnite game look: the same stylized 3D shapes, proportions, colours, face and outfit as in the image. Clean stylized game materials exactly like the game. Do not make it photorealistic, do not add realistic skin pores, wear or dirt.
+Do not redesign or beautify the character.
+Do not create different versions of the same character.
+The entire sheet must depict ONE consistent individual. Create a clean studio character sheet containing:
+1. full-body front view;
+2. full-body three-quarter view;
+3. full-body side profile;
+4. full-body back view;
+5. large three-quarter close-up of the head;
+6. frontal close-up of the head;
+7. hands and gloves detail;
+8. boots detail.
+Keep proportions identical across all views.
+Use a simple neutral grey studio background with soft even lighting.
+No cinematic environment. No dramatic shadows. No props. No text labels. No captions. No numbers. No logos. No additional characters. No duplicate characters inside individual panels.
+The result should look like a professional film-production character reference board designed for visual continuity and AI video generation.

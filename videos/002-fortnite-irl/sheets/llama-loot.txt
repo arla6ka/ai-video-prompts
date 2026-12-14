@@ -1,0 +1,10 @@
+Turn every item in the uploaded Fortnite loot image into a real, photorealistic physical object, photographed lying on real green backyard grass in afternoon sun, all together in one natural scattered group. Keep each item's exact game shape and colour, but make it look like a real manufactured or natural object a child could pick up:
+- the Shield Potion: a real round glass jar with a hinged wire clasp lid, filled with glowing-free bright blue liquid with bubbles, a small purple ribbon tied on the neck;
+- small Shield Potions: real small glass bottles with cork stoppers and blue liquid;
+- bandages: real rolled white gauze bandages with red bands and metal clips;
+- wood: real short birch logs with bark;
+- stone: real terracotta bricks with three holes;
+- metal: real short steel I-beam offcuts;
+- gold bars: real polished gold ingots in a small pile;
+- real brass pistol cartridges and real red plastic shotgun shells, scattered small.
+Real scale (a log is about 40 cm, a brick is brick size, a gold bar fits in a palm), real shadows and contact with the grass, no glow, no hovering, no cartoon look. No people, no text.
