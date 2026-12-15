@@ -1,0 +1,41 @@
+REFERENCES
+
+@Image1 — Exact appearance reference for Batyr Red from the reference sheet: a broad Kazakh warrior of about 30 with a short black beard, a pointed steel helmet with a tall red horsehair plume, rust-red quilted armour under a steel lamellar vest, a round leather shield. Preserve 100% of the facial features, body proportions, skin and surface texture, clothing and overall identity from @Image1. Do not redesign or beautify the character. It is a physically real man in the real world with real weight, real light and real shadows. He is 1.85 metres tall, a real human actor in real armour. He wears this armour the whole time: no suit, no modern clothes.
+
+FORMAT: 10 seconds / ONE CONTINUOUS SHOT / 4:3 aspect ratio / 30 FPS.
+
+STYLE: Authentic amateur home video recorded on an early-2000s consumer MiniDV camcorder by a wedding guest standing in the hotel lobby. Low-resolution digital footage, visible compression artifacts, digital noise, slightly washed-out colors, imperfect white balance, natural motion blur, limited dynamic range and occasional exposure fluctuations, including a brief auto-exposure pump whenever the camera swings toward a bright light. Raw, unpolished documentary realism. Absolutely no modern cinematic aesthetic, no shallow depth of field, no cinematic color grading.
+
+COLOR: Warm tungsten chandelier light with yellow-orange skin tones, white tablecloths slightly blown out, gold reflections on the chairs; the red horsehair plume is the strongest colour in frame. No cinematic grading.
+
+CAMERA: Entirely handheld by one real person. The operator stands still in the marble lobby 6 metres from the entrance, at a diagonal to the doors, filming at chest height; the edge of a tall flower arrangement on the left stays in the foreground for the first seconds. The camera never goes outside. Natural human camera shake and breathing sway, imperfect framing, the operator sometimes catches up with the action a beat late, abrupt manual optical zooms in and out with brief focus hunting, fast whip pans with motion blur, spontaneous reframing. No stabilization, no gimbal, no drone, no dolly, no robotic or cinematic tracking movement, no slow motion.
+
+ENVIRONMENT: The real marble lobby of a fancy banquet hall at night: tall double glass doors wide open to the dark street, a red carpet from the doors to the hall, a doorman in a black suit and white gloves beside the doors, six guests in evening clothes holding phones.
+
+CHARACTERS: ONE doorman in his fifties, a real person. @Image1 rides in on ONE real brown horse with white ribbons braided in its mane.
+
+PERFORMANCE: The doorman keeps a professional deadpan; only his eyebrows rise, then he bows slowly. Guests react naturally, small steps back, phones up. No exaggerated faces, no wide-open eyes, no open mouths. @Image1 is calm and dignified, never waves.
+
+MOOD: A grand entrance nobody planned for.
+
+TIMELINE:
+
+[0:00–0:03]
+
+Wide diagonal view of the open doors, the flower arrangement soft in the left foreground. At 0.6s the horse's head appears in the doorway from the dark street; at 1.2s @Image1 rides in at a slow walk, hooves clacking on the marble, plume brushing the top of the door frame. At 2.0s the operator makes an abrupt optical zoom in toward the horse's hooves on the red carpet, focus hunts for a moment.
+
+[0:03–0:06]
+
+At 3.2s the operator zooms back out to the wide and tilts up to show @Image1 sitting tall in the saddle. At 4.0s the guests step back and raise their phones. Only after the horse stops in front of the doorman, at 4.6s, does the doorman slowly bow deeply, one white-gloved hand on his chest. At 5.2s the camera makes a quick crash zoom onto the doorman's bowed head.
+
+[0:06–0:10]
+
+At 6.4s the camera whip-pans right, catching up a beat late, as @Image1 rides past the operator close enough that the horse's flank and ribbons fill and swipe across the frame. At 7.6s the camera pulls back to a wide again as he nods once to the doorman and rides on toward the hall doors. The camera settles on the doorman still bowing for the last second.
+
+LOGIC RULES: One horse, one rider, one doorman. The doors are already open, nothing breaks. The horse walks only, never runs or rears. The rider stays in the saddle the whole time.
+
+SOUND: NO BGM. No music of any kind: no score, no soundtrack, no instrumental, no underscore, no ambient pad, no drone, no tone bed, no swell, no sting, no humming, no singing, no whistling, no lyrics. Only natural diegetic sounds of what is visible. Horseshoes clacking slowly on marble, the horse snorting once, leather creaking, guests' quiet murmurs, the swish of the doorman's sleeve as he bows, distant clinking glasses from the hall. Authentic low-quality early-2000s camcorder microphone audio, slightly muffled, with handling noise when the operator moves. No dialogue. No subtitles.
+
+NEGATIVE PROMPT: No horse rearing. No horse inside the doorman. No second horse. No modern clothes on @Image1. No character looking directly into the camera. No cuts. No slow motion. No cartoon rendering of the real world. No text, no logos, no watermarks. No extra limbs, no merged bodies, no duplicated characters.
+
+Stable face throughout. Stable character appearance throughout. No morphing. No deformation.

@@ -1,0 +1,42 @@
+REFERENCES
+
+@Image1 — Exact appearance reference for Batyr Red from the reference sheet: a broad Kazakh warrior of about 30 with a short black beard, a pointed steel helmet with a tall red horsehair plume, rust-red quilted armour under a steel lamellar vest, a round leather shield. Preserve 100% of the facial features, body proportions, skin and surface texture, clothing and overall identity from @Image1. Do not redesign or beautify the character. It is a physically real man in the real world with real weight, real light and real shadows. He is 1.85 metres tall, a real human actor in real armour. He wears this armour the whole time: no suit, no modern clothes.
+@Image2 — Exact appearance reference for Batyr Blue from the reference sheet: a big Kazakh warrior of about 35 with a thick moustache, a pointed steel helmet with a white horsehair plume, dark-blue quilted armour under chain mail. Preserve 100% of the facial features, body proportions, skin and surface texture, clothing and overall identity from @Image2. Do not redesign or beautify the character. It is a physically real man in the real world with real weight, real light and real shadows. He is 1.90 metres tall, a real human actor in real armour. He wears this armour the whole time: no suit, no modern clothes.
+
+FORMAT: 10 seconds / ONE CONTINUOUS SHOT / 4:3 aspect ratio / 30 FPS.
+
+STYLE: Authentic amateur home video recorded on an early-2000s consumer MiniDV camcorder by a guest at a front table. Low-resolution digital footage, visible compression artifacts, digital noise, slightly washed-out colors, imperfect white balance, natural motion blur, limited dynamic range and occasional exposure fluctuations, including a brief auto-exposure pump whenever the camera swings toward a bright light. Raw, unpolished documentary realism. Absolutely no modern cinematic aesthetic, no shallow depth of field, no cinematic color grading.
+
+COLOR: Warm tungsten chandelier light with yellow-orange skin tones, white tablecloths slightly blown out, gold reflections on the chairs; the red horsehair plume is the strongest colour in frame. No cinematic grading.
+
+CAMERA: Entirely handheld by one real person. The operator stands beside the stage, 4 metres from the couple's head table, at a diagonal, the edge of the balloon arch occasionally swaying into the top of the frame. Natural human camera shake and breathing sway, imperfect framing, the operator sometimes catches up with the action a beat late, abrupt manual optical zooms in and out with brief focus hunting, fast whip pans with motion blur, spontaneous reframing. No stabilization, no gimbal, no drone, no dolly, no robotic or cinematic tracking movement, no slow motion.
+
+ENVIRONMENT: A real Kazakh wedding banquet hall (toi) in Almaty at night: round tables with white tablecloths crowded with plates of beshbarmak, salads, fruit and bottles, gold-painted chairs, crystal chandeliers, a stage with a white-and-gold balloon arch at the far end, a polished dance floor in the middle, about eighty guests in suits and sparkly evening dresses. The bride and groom sit at the long head table on the stage; a host in a shiny suit holds a microphone.
+
+CHARACTERS: @Image1 and @Image2 walk up to the head table carrying a big gift between them.
+
+PERFORMANCE: The groom keeps a polite, frozen smile. The bride covers her mouth with one hand. Guests applaud with confused faces. @Image1 and @Image2 are completely proud and serious. No exaggerated faces, no wide-open eyes.
+
+MOOD: Every toi has a gift moment.
+
+TIMELINE:
+
+[0:00–0:03]
+
+Wide view of the head table. @Image1 and @Image2 walk in from the left carrying something long wrapped in red cloth with a gold bow, one at each end. At 1.8s the operator zooms in on the bow.
+
+[0:03–0:06]
+
+At 3.0s they lay it on the table in front of the couple and @Image2 pulls the red cloth away in one move. At 3.6s it is revealed: a full-size real wooden saddle with silver decorations and a long curved sword lying on top. The camera makes an abrupt crash zoom onto the sword, focus hunting, then onto the groom's frozen smile at 4.8s.
+
+[0:06–0:10]
+
+At 6.0s @Image1 lifts the groom's arm and claps him on the back so hard he nearly falls forward. At 7.2s the camera pulls back to the wide as the guests applaud. The camera settles on the saddle on the table for the last second.
+
+LOGIC RULES: One saddle, one sword, one red cloth. The sword stays on the saddle, nobody draws it. The table holds the weight.
+
+SOUND: NO BGM. No music of any kind: no score, no soundtrack, no instrumental, no underscore, no ambient pad, no drone, no tone bed, no swell, no sting, no humming, no singing, no whistling, no lyrics. Only natural diegetic sounds of what is visible. Footsteps on the stage, the swish of cloth pulled away, a heavy wooden thud as the saddle lands on the table, metal clink of the sword, polite applause, a slap on the back. Authentic low-quality early-2000s camcorder microphone audio, slightly muffled, with handling noise when the operator moves. No dialogue. No subtitles.
+
+NEGATIVE PROMPT: No weapon pointed at anyone. No gift box instead of a saddle. No character looking directly into the camera. No cuts. No slow motion. No cartoon rendering of the real world. No text, no logos, no watermarks. No extra limbs, no merged bodies, no duplicated characters.
+
+Stable face throughout. Stable character appearance throughout. No morphing. No deformation.

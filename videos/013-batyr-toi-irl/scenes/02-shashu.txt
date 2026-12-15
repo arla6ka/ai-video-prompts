@@ -1,0 +1,41 @@
+REFERENCES
+
+@Image1 — Exact appearance reference for Batyr Red from the reference sheet: a broad Kazakh warrior of about 30 with a short black beard, a pointed steel helmet with a tall red horsehair plume, rust-red quilted armour under a steel lamellar vest, a round leather shield. Preserve 100% of the facial features, body proportions, skin and surface texture, clothing and overall identity from @Image1. Do not redesign or beautify the character. It is a physically real man in the real world with real weight, real light and real shadows. He is 1.85 metres tall, a real human actor in real armour. He wears this armour the whole time: no suit, no modern clothes.
+
+FORMAT: 10 seconds / ONE CONTINUOUS SHOT / 4:3 aspect ratio / 30 FPS.
+
+STYLE: Authentic amateur home video recorded on an early-2000s consumer MiniDV camcorder by a cousin standing at the edge of the dance floor. Low-resolution digital footage, visible compression artifacts, digital noise, slightly washed-out colors, imperfect white balance, natural motion blur, limited dynamic range and occasional exposure fluctuations, including a brief auto-exposure pump whenever the camera swings toward a bright light. Raw, unpolished documentary realism. Absolutely no modern cinematic aesthetic, no shallow depth of field, no cinematic color grading.
+
+COLOR: Warm tungsten chandelier light with yellow-orange skin tones, white tablecloths slightly blown out, gold reflections on the chairs; the red horsehair plume is the strongest colour in frame. No cinematic grading.
+
+CAMERA: Entirely handheld by one real person. The operator stands at the edge of the dance floor 5 metres from the couple, low at waist height, with the back of a gold chair in the bottom-left foreground for the first two seconds. Natural human camera shake and breathing sway, imperfect framing, the operator sometimes catches up with the action a beat late, abrupt manual optical zooms in and out with brief focus hunting, fast whip pans with motion blur, spontaneous reframing. No stabilization, no gimbal, no drone, no dolly, no robotic or cinematic tracking movement, no slow motion.
+
+ENVIRONMENT: A real Kazakh wedding banquet hall (toi) in Almaty at night: round tables with white tablecloths crowded with plates of beshbarmak, salads, fruit and bottles, gold-painted chairs, crystal chandeliers, a stage with a white-and-gold balloon arch at the far end, a polished dance floor in the middle, about eighty guests in suits and sparkly evening dresses. The bride in a white gown and the groom in a dark suit stand together in the middle of the dance floor; guests stand in a circle around them.
+
+CHARACTERS: @Image1 stands at the edge of the circle holding his round leather shield flat like a tray, piled high with wrapped sweets, small coins and baursak.
+
+PERFORMANCE: The bride and groom smile politely, then laugh and cover their heads. Guests drop instantly to the floor to grab sweets, which is the tradition, and laugh. @Image1 stays completely serious and proud, nodding once. No exaggerated faces.
+
+MOOD: The shashu blessing, batyr style.
+
+TIMELINE:
+
+[0:00–0:03]
+
+Wide view of the circle around the couple, guests clapping in rhythm. At 0.8s the operator makes an abrupt zoom in on the shield: the sweets are piled impossibly high, a few slide off the top. At 2.2s the zoom snaps back out to the wide as @Image1 steps into the circle.
+
+[0:03–0:06]
+
+At 3.2s @Image1 grips the shield with both hands, bends his knees and swings it up in one big arc. At 3.8s the whole pile launches high over the couple's heads. The camera tilts up fast to follow the cloud of sweets and coins under the chandeliers, exposure pumping toward the bright lights, then at 4.8s everything rains down on the couple, who laugh and cover their heads.
+
+[0:06–0:10]
+
+At 6.2s the camera whip-pans down to the floor: a dozen guests dive and scramble on the parquet, grabbing sweets, laughing, an aunt stuffing them in her handbag. At 8.0s the camera crash-zooms back to @Image1, who nods once, proud, the empty shield at his side. The camera settles on him for the last second.
+
+LOGIC RULES: Exactly one shield. Sweets and coins fall softly and nobody is hurt. The shield never leaves his hands. The bride and groom stay standing.
+
+SOUND: NO BGM. No music of any kind: no score, no soundtrack, no instrumental, no underscore, no ambient pad, no drone, no tone bed, no swell, no sting, no humming, no singing, no whistling, no lyrics. Only natural diegetic sounds of what is visible. Rhythmic clapping, a huge rustling whoosh of sweets, hundreds of wrapped sweets and coins pattering on the parquet, laughter, guests scrambling, chairs scraping. Authentic low-quality early-2000s camcorder microphone audio, slightly muffled, with handling noise when the operator moves. No dialogue. No subtitles.
+
+NEGATIVE PROMPT: No sweets floating in the air. No shield flying away. No confetti instead of sweets. No character looking directly into the camera. No cuts. No slow motion. No cartoon rendering of the real world. No text, no logos, no watermarks. No extra limbs, no merged bodies, no duplicated characters.
+
+Stable face throughout. Stable character appearance throughout. No morphing. No deformation.

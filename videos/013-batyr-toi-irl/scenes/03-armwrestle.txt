@@ -1,0 +1,41 @@
+REFERENCES
+
+@Image1 — Exact appearance reference for Batyr Red from the reference sheet: a broad Kazakh warrior of about 30 with a short black beard, a pointed steel helmet with a tall red horsehair plume, rust-red quilted armour under a steel lamellar vest, a round leather shield. Preserve 100% of the facial features, body proportions, skin and surface texture, clothing and overall identity from @Image1. Do not redesign or beautify the character. It is a physically real man in the real world with real weight, real light and real shadows. He is 1.85 metres tall, a real human actor in real armour. He wears this armour the whole time: no suit, no modern clothes.
+
+FORMAT: 10 seconds / ONE CONTINUOUS SHOT / 4:3 aspect ratio / 30 FPS.
+
+STYLE: Authentic amateur home video recorded on an early-2000s consumer MiniDV camcorder by a guest sitting at the next table. Low-resolution digital footage, visible compression artifacts, digital noise, slightly washed-out colors, imperfect white balance, natural motion blur, limited dynamic range and occasional exposure fluctuations, including a brief auto-exposure pump whenever the camera swings toward a bright light. Raw, unpolished documentary realism. Absolutely no modern cinematic aesthetic, no shallow depth of field, no cinematic color grading.
+
+COLOR: Warm tungsten chandelier light with yellow-orange skin tones, white tablecloths slightly blown out, gold reflections on the chairs; the red horsehair plume is the strongest colour in frame. No cinematic grading.
+
+CAMERA: Entirely handheld by one real person. The operator sits at the next table 2.5 metres away, filming over the shoulder of a guest whose dark jacket fills the right edge of the frame for the first seconds. The camera stays seated. Natural human camera shake and breathing sway, imperfect framing, the operator sometimes catches up with the action a beat late, abrupt manual optical zooms in and out with brief focus hunting, fast whip pans with motion blur, spontaneous reframing. No stabilization, no gimbal, no drone, no dolly, no robotic or cinematic tracking movement, no slow motion.
+
+ENVIRONMENT: A real Kazakh wedding banquet hall (toi) in Almaty at night: round tables with white tablecloths crowded with plates of beshbarmak, salads, fruit and bottles, gold-painted chairs, crystal chandeliers, a stage with a white-and-gold balloon arch at the far end, a polished dance floor in the middle, about eighty guests in suits and sparkly evening dresses. One round table pushed clear of plates in the middle; guests crowd around it.
+
+CHARACTERS: @Image1 sits at the table facing a tiny Kazakh grandmother of about 80 in a white headscarf (kimeshek) and a velvet vest, sitting very straight. Their right hands are locked in an arm-wrestle on the tablecloth, elbows down. ONE grandmother, a real person.
+
+PERFORMANCE: @Image1 strains for real: veins on his neck, teeth clenched, plume trembling. The grandmother is completely calm, expressionless, not even looking at her hand, chewing slowly. Guests watch with tight, held-in smiles. No exaggerated faces, no open mouths.
+
+MOOD: Family honour.
+
+TIMELINE:
+
+[0:00–0:03]
+
+Medium view of both at the table. At 0.5s @Image1 pushes hard; their hands stay exactly in the middle, shaking slightly. At 1.6s the operator zooms in slowly on the locked hands: his huge hand, her small wrinkled hand, neither moves.
+
+[0:03–0:06]
+
+At 3.2s the camera zooms out and tilts up to @Image1's face, red and straining. At 4.4s the grandmother, still looking away and chewing, slowly and calmly bends his arm all the way down and presses the back of his hand onto the tablecloth. Only after his hand touches the table, at 5.2s, do the guests explode in cheers.
+
+[0:06–0:10]
+
+At 6.2s the camera whip-pans across the cheering crowd, catching up a beat late, then whips back at 7.4s: the grandmother pats @Image1's cheek twice and pours him a cup of tea. @Image1 stares at his hand. The camera crash-zooms onto his stunned, deadpan face and settles there.
+
+LOGIC RULES: Exactly two arms in the contest, two people. Elbows stay on the table. The grandmother wins, never the batyr. Nobody is hurt. One teapot, one cup.
+
+SOUND: NO BGM. No music of any kind: no score, no soundtrack, no instrumental, no underscore, no ambient pad, no drone, no tone bed, no swell, no sting, no humming, no singing, no whistling, no lyrics. Only natural diegetic sounds of what is visible. Fabric creaking, the table creaking under pressure, @Image1 grunting, a soft thump as his hand touches the table, a roar of cheering, tea pouring into a cup. Authentic low-quality early-2000s camcorder microphone audio, slightly muffled, with handling noise when the operator moves. No dialogue. No subtitles.
+
+NEGATIVE PROMPT: No third arm. No hands merging. No table breaking. The grandmother never strains. No character looking directly into the camera. No cuts. No slow motion. No cartoon rendering of the real world. No text, no logos, no watermarks. No extra limbs, no merged bodies, no duplicated characters.
+
+Stable face throughout. Stable character appearance throughout. No morphing. No deformation.

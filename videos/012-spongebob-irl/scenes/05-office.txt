@@ -1,0 +1,19 @@
+@Image1 — exact appearance of Squidward from the reference sheet: a tall pale teal-grey octopus with a big droopy nose, bored half-closed eyes, a brown short-sleeved shirt, about 1.7 m tall. Keep the exact cartoon design as a solid physical figure in the real world, with real light, real shadows and real weight.
+FORMAT: 10 seconds / ONE CONTINUOUS SHOT / 4:3 aspect ratio / 30 FPS.
+STYLE: Authentic amateur home video recorded on an early-2000s consumer MiniDV camcorder. Low-resolution digital footage, visible compression artifacts, digital noise, slightly washed-out colors, imperfect white balance, natural motion blur, limited dynamic range and occasional exposure fluctuations. Raw, unpolished documentary realism. Absolutely no modern cinematic aesthetic.
+CAMERA: Handheld by a coworker 3 metres away, side-on, clear view of the desk.
+ENVIRONMENT: A real grey open-plan office with cubicles and a window to a sunny park.
+CHARACTERS: @Image1 sits at his cubicle desk at a keyboard, bored.
+MOOD: Monday.
+TIMELINE:
+[0:00–0:04]
+@Image1 types slowly, eyes half closed. Loud happy laughter from outside the window.
+[0:04–0:06]
+He turns his head, looks out at the window, then turns back.
+[0:06–0:10]
+He slams his face down onto the keyboard in one fast motion, keys jumping, and stays there.
+LOGIC RULES: Nothing on the desk except the keyboard and a monitor. His head keeps its shape. Nobody ever looks at the camera.
+SOUND: Keyboard clicks, laughter, a loud keyboard smash. Authentic low-quality early-2000s camcorder microphone audio.
+No dialogue. No music, no melodies, no background score. Only natural diegetic sounds.
+No on-screen text, no logos, no watermarks, no timestamps. No cuts. No slow motion. The @Image characters are stylized 3D animated cartoon characters exactly as in their reference sheets, standing in the real world with real light, real shadows and real weight. Everything else is real live-action footage. No blood, no injuries: anyone knocked over gets up unhurt.
+Stable character appearance throughout. No morphing. No deformation.

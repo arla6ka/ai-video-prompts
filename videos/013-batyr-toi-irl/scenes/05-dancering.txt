@@ -1,0 +1,42 @@
+REFERENCES
+
+@Image1 — Exact appearance reference for Batyr Red from the reference sheet: a broad Kazakh warrior of about 30 with a short black beard, a pointed steel helmet with a tall red horsehair plume, rust-red quilted armour under a steel lamellar vest, a round leather shield. Preserve 100% of the facial features, body proportions, skin and surface texture, clothing and overall identity from @Image1. Do not redesign or beautify the character. It is a physically real man in the real world with real weight, real light and real shadows. He is 1.85 metres tall, a real human actor in real armour. He wears this armour the whole time: no suit, no modern clothes.
+@Image2 — Exact appearance reference for Batyr Blue from the reference sheet: a big Kazakh warrior of about 35 with a thick moustache, a pointed steel helmet with a white horsehair plume, dark-blue quilted armour under chain mail. Preserve 100% of the facial features, body proportions, skin and surface texture, clothing and overall identity from @Image2. Do not redesign or beautify the character. It is a physically real man in the real world with real weight, real light and real shadows. He is 1.90 metres tall, a real human actor in real armour. He wears this armour the whole time: no suit, no modern clothes.
+
+FORMAT: 10 seconds / ONE CONTINUOUS SHOT / 4:3 aspect ratio / 30 FPS.
+
+STYLE: Authentic amateur home video recorded on an early-2000s consumer MiniDV camcorder by a cousin dancing in the ring with the camera. Low-resolution digital footage, visible compression artifacts, digital noise, slightly washed-out colors, imperfect white balance, natural motion blur, limited dynamic range and occasional exposure fluctuations, including a brief auto-exposure pump whenever the camera swings toward a bright light. Raw, unpolished documentary realism. Absolutely no modern cinematic aesthetic, no shallow depth of field, no cinematic color grading.
+
+COLOR: Warm tungsten chandelier light with yellow-orange skin tones, white tablecloths slightly blown out, gold reflections on the chairs; the red horsehair plume is the strongest colour in frame. No cinematic grading.
+
+CAMERA: Entirely handheld by one real person. The operator is inside the ring of dancing guests at chest height, 3 metres from the centre, bouncing slightly to the rhythm; dancers' shoulders and sleeves cross the foreground. The camera stays inside the ring the whole time and never goes high or wide. Natural human camera shake and breathing sway, imperfect framing, the operator sometimes catches up with the action a beat late, abrupt manual optical zooms in and out with brief focus hunting, fast whip pans with motion blur, spontaneous reframing. No stabilization, no gimbal, no drone, no dolly, no robotic or cinematic tracking movement, no slow motion.
+
+ENVIRONMENT: A real Kazakh wedding banquet hall (toi) in Almaty at night: round tables with white tablecloths crowded with plates of beshbarmak, salads, fruit and bottles, gold-painted chairs, crystal chandeliers, a stage with a white-and-gold balloon arch at the far end, a polished dance floor in the middle, about eighty guests in suits and sparkly evening dresses. The lights are dimmed and coloured party lights sweep the polished dance floor; about thirty guests stand in a tight circle clapping.
+
+CHARACTERS: @Image1 and @Image2 dance the Kazakh kara zhorga side by side in the centre of the ring: shoulders shaking fast, fists held forward like holding reins, knees bouncing like riding a horse. ONE tiny Kazakh grandmother of about 80 in a white headscarf (kimeshek) and a dark velvet vest, the same one who won the arm-wrestle, a real person.
+
+PERFORMANCE: Both batyrs dance with total seriousness and perfect timing, plumes bouncing. The grandmother is calm and expressionless, chewing slowly, and dances better than both of them with small precise shoulder shakes. The guests clap and grin. No exaggerated faces, no open mouths.
+
+MOOD: The real party starts.
+
+TIMELINE:
+
+[0:00–0:03]
+
+Medium shot at chest height of @Image1 and @Image2 doing the kara zhorga in sync in the centre of the ring, plumes bouncing, armour plates rattling, guests clapping all around. At 1.2s the operator makes a quick optical zoom in on their shaking shoulders and the bouncing plumes, then at 2.2s zooms back out to the medium shot.
+
+[0:03–0:06]
+
+At 3.0s the grandmother steps into the ring between the two batyrs, still chewing, and starts the same shoulder shake, smaller and faster and perfectly in rhythm. At 3.8s the camera makes a crash zoom onto her calm face and shaking shoulders. At 4.6s a clapping guest's shoulder swipes across the lens.
+
+[0:06–0:10]
+
+At 6.0s the camera pulls back to the medium shot: only after they see her do both batyrs glance at each other and copy her exact move, now three in a row. At 7.4s the guests cheer and three more join the line behind them. The camera bounces with the rhythm and settles on the three of them dancing for the last second.
+
+LOGIC RULES: Exactly two batyrs and one grandmother in the centre. The grandmother is the same person the whole time. Everyone does the same shoulder dance. Nobody falls. The camera stays at chest height inside the ring.
+
+SOUND: NO BGM. No music of any kind: no score, no soundtrack, no instrumental, no underscore, no ambient pad, no drone, no tone bed, no swell, no sting, no humming, no singing, no whistling, no lyrics. Only natural diegetic sounds of what is visible. Armour plates rattling in rhythm, stomping feet on the parquet, the crowd clapping in rhythm, whoops and laughter, a chair scraping. Authentic low-quality early-2000s camcorder microphone audio, slightly muffled, with handling noise when the operator moves. No dialogue. No subtitles.
+
+NEGATIVE PROMPT: No breakdancing. No duplicated dancers. No high wide shot. No music. No character looking directly into the camera. No cuts. No slow motion. No cartoon rendering of the real world. No text, no logos, no watermarks. No extra limbs, no merged bodies, no duplicated characters.
+
+Stable face throughout. Stable character appearance throughout. No morphing. No deformation.

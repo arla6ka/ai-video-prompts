@@ -6,6 +6,10 @@ Came from a DM? Newest video is at the top.
 
 | # | Video | Models |
 |-|-|-|
+| 013 | [Batyr toi IRL](videos/013-batyr-toi-irl/) · two batyrs at a modern Kazakh wedding | Nano Banana Pro, MAGI-2 |
+| 012 | [SpongeBob IRL](videos/012-spongebob-irl/) · spongebob characters stuck in an atm, a gym, a kitchen and a park | Nano Banana Pro, MAGI-2 |
+| 011 | [Batyr IRL](videos/011-batyr-irl/) · a kazakh batyr in an airport, a gym, a drive-thru and a taxi | Nano Banana Pro, MAGI-2 |
+| 010 | [Aldar Kose IRL](videos/010-aldar-kose-irl/) · the kazakh trickster running modern hustles on a rich bai | Nano Banana Pro, MAGI-2 |
 | 009 | [Mario IRL](videos/009-mario-irl/) · mario doing his moves at a bowling alley and an office | gpt-image-2, MAGI-2 |
 | 008 | [One Piece IRL](videos/008-one-piece-irl/) · one piece straw hats doing everyday errands | gpt-image-2, MAGI-2 |
 | 007 | [Minions IRL](videos/007-minions-irl/) · minions doing their christmas errands | gpt-image-2, MAGI-2 |
