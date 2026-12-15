@@ -1,0 +1,46 @@
+REFERENCES
+
+@Image1 — Exact appearance reference for the Grinch in his homemade Santa disguise from the reference sheet: one real adult performer about 1.80 m tall in the same lime-green fur creature costume with the sly closed-mouth smile, a red velvet Santa hat, a fluffy white fake beard below his green chin, a red Santa coat with white fur trim and a black belt, green furry legs and black boots. Preserve 100% of the facial features, body proportions, skin and surface texture, clothing and overall identity from @Image1. Do not redesign or beautify the character. It is a physically real performer in a costume in the real world with real weight, real light and real shadows. He is 1.80 metres tall. He keeps his mouth closed the whole time.
+@Image2 — Exact appearance reference for Max from the reference sheet: one real small scruffy reddish-brown mixed-breed dog the size of a beagle, long floppy ears, a messy tuft of fur on top of his head, a red studded collar. Preserve 100% of the facial features, body proportions, skin and surface texture, clothing and overall identity from @Image2. Do not redesign or beautify the character. It is a physically real dog in the real world with real weight, real light and real shadows. He is a real dog about 40 cm tall at the shoulder.
+
+FORMAT: 10 seconds / ONE CONTINUOUS SHOT / 4:3 aspect ratio / 30 FPS.
+
+STYLE: Authentic amateur home video recorded on an early-2000s consumer MiniDV camcorder by the mom sitting in the armchair across the living room. Low-resolution digital footage, visible compression artifacts, digital noise, slightly washed-out colors, imperfect white balance, natural motion blur, limited dynamic range and occasional exposure fluctuations, including a brief auto-exposure pump whenever the camera swings toward a bright light. Raw, unpolished documentary realism. Absolutely no modern cinematic aesthetic, no shallow depth of field, no cinematic color grading.
+
+COLOR: Natural light only: blue winter dusk with warm Christmas bulbs, or warm tungsten indoor lamps, or flat grey winter daylight. Slightly washed-out colours, the lime-green fur is the most saturated thing in frame. No cinematic grading.
+
+CAMERA: Entirely handheld by one real person. The operator is the mom, sitting in an armchair across the living room 4 metres from the fireplace at seated chest height; the fabric armrest of her chair stays in the bottom-left foreground. She starts on a wide view with the fireplace on the left and the couch on the right. At 2.3s, the moment the boots hit the ash, she makes a sudden aggressive crash zoom into the firebox. At 6.0s she zooms back out fast and whip-pans right to the couch, then at 7.8s whip-pans back to the fireplace. Every zoom is a real optical zoom of the handheld camcorder from the operator's fixed spot, never the camera physically flying toward the subject: the background stays compressed and parallel, with a brief focus hunt after each zoom lands. Natural human camera shake and breathing sway, imperfect framing, the operator sometimes catches up with the action a beat late, abrupt manual optical zooms in and out with brief focus hunting, fast whip pans with motion blur, spontaneous reframing. No stabilization, no gimbal, no drone, no dolly, no robotic or cinematic tracking movement, no slow motion.
+
+ENVIRONMENT: A real cosy American living room at night on Christmas Eve: a brick fireplace with NO fire, only cold grey ash in the firebox, stockings on the mantel, a decorated tree with lights, a beige couch, a coffee table with a plate of cookies and a glass of milk, warm lamp light.
+
+CHARACTERS: ONE dad, a real man in his forties in flannel pajamas, sits on the couch holding a white mug. @Image1 comes down the chimney with ONE big red sack. @Image2 follows him down.
+
+PERFORMANCE: The dad is completely deadpan and never gets up. @Image1 is careful, then caught, then sly. Nobody looks at the lens. No exaggerated faces, no open mouths.
+
+MOOD: He came down the chimney.
+
+TIMELINE:
+
+[0:00–0:02.3]
+
+Wide and quiet. The dad sips from his mug. A thin trickle of black soot rattles down into the cold firebox, a second trickle, the stockings sway slightly.
+
+[0:02.3–0:06]
+
+At 2.3s two black boots drop down the flue and slam into the ash, the knees bending deep to take the weight. At that exact moment the camera crash-zooms into the firebox. A grey cloud of ash bursts out from under the boots, grows over a second and rolls across the hearth. @Image1 crouches out of the firebox bent double, the red sack scraping out behind him over the bricks, stands up to his full height and slaps soot off his red coat.
+
+[0:06–0:07.8]
+
+At 6.0s @Image1 freezes mid-step with the sack over his shoulder. The camera zooms out fast and whip-pans right to the couch: the dad sits still with the mug at his chin, stares toward the fireplace, and takes one slow sip.
+
+[0:07.8–0:10]
+
+At 7.8s the camera whip-pans back to the fireplace and settles on a medium-wide hold: @Image1 stands frozen by the hearth with the sack, ash still settling around his boots, and @Image2 drops down into the ash behind him with a small soft puff, lands on his four paws, shakes the soot out of his fur and sits beside the boots.
+
+LOGIC RULES: One performer, one red sack, one dog, one dad, one mug. The fireplace never has flames. The ash cloud starts at the boots, grows, and settles over the following seconds. @Image2 lands on his paws unhurt. The dad stays seated the whole time. Hands and objects make real contact: fingers visibly close around what they hold, nothing hovers. Every object has real weight and momentum; falls follow through and land, and things that land bounce once and settle. Dust, ash, slush and snow puffs grow from the point of contact over about a second and settle, never pop in. Object counts and sizes stay the same from the first frame to the last. Nothing appears or vanishes.
+
+SOUND: NO BGM. No music of any kind: no score, no soundtrack, no instrumental, no underscore, no ambient pad, no drone, no tone bed, no swell, no sting, no humming, no singing, no whistling, no lyrics. Only natural diegetic sounds of what is visible. Soot rattling down the flue, a heavy thump of boots in ash, a soft whoosh of ash, the sack scraping the bricks, the dog's collar jingling, a slurp from the mug, a clock ticking, the tree lights buzzing softly. Authentic low-quality early-2000s camcorder microphone audio, slightly muffled, with handling noise when the operator moves. No dialogue. No subtitles.
+
+NEGATIVE PROMPT: No fire, no flames, no embers, no smoke from a fire. No injuries. No talking. No glow, no flash, no light burst, no energy effect, no sparkles, no lens flare bloom, no light-up of any kind. No character looking at or performing for the lens. No hand hovering above an object without touching it. No object appearing in a hand from nowhere. No morphing, no prop changing shape. No extra limbs, no extra fingers, no merged bodies, no duplicate people, no second Grinch. No character looking directly into the camera. No cuts. No slow motion. No cartoon rendering of the real world. No text, no logos, no watermarks. No extra limbs, no merged bodies, no duplicated characters.
+
+Stable face throughout. Stable character appearance throughout. No morphing. No deformation.

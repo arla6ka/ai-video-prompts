@@ -1,0 +1,45 @@
+REFERENCES
+
+@Image1 — Exact appearance reference for Lady Dimitrescu from the reference sheet: one real extremely tall elegant woman about 2.20 m tall, pale skin, dark wavy hair, red lipstick, a cool amused smile, a long white dress with a black belt, a pearl necklace, long black gloves, a huge wide-brimmed white hat. Preserve 100% of the facial features, body proportions, skin and surface texture, clothing and overall identity from @Image1. Do not redesign or beautify the character. It is a physically real woman in a costume in the real world with real weight, real light and real shadows. She is 2.20 metres tall, far taller than every person around her, with very long arms. She always moves slowly and elegantly.
+
+FORMAT: 10 seconds / ONE CONTINUOUS SHOT / 4:3 aspect ratio / 30 FPS.
+
+STYLE: Authentic amateur home video recorded on an early-2000s consumer MiniDV camcorder by a friend filming the pickup game from the sideline. Low-resolution digital footage, visible compression artifacts, digital noise, slightly washed-out colors, imperfect white balance, natural motion blur, limited dynamic range and occasional exposure fluctuations, including a brief auto-exposure pump whenever the camera swings toward a bright light. Raw, unpolished documentary realism. Absolutely no modern cinematic aesthetic, no shallow depth of field, no cinematic color grading.
+
+COLOR: Flat fluorescent light or grey daylight, slightly washed-out colours, a faint greenish tint under fluorescent tubes. No cinematic grading.
+
+CAMERA: Entirely handheld by one real person. The operator stands on the sideline of the court 5 metres from the hoop at chest height and never leaves that spot; nothing blocks the view. Every zoom is a real optical zoom from the operator's fixed spot, not a camera physically moving closer: the background stays compressed and the operator never walks. Natural human camera shake and breathing sway, imperfect framing, the operator sometimes catches up with the action a beat late, abrupt manual optical zooms in and out with brief focus hunting, fast whip pans with motion blur, spontaneous reframing. No stabilization, no gimbal, no drone, no dolly, no robotic or cinematic tracking movement, no slow motion.
+
+ENVIRONMENT: A real public outdoor basketball court in a city park on a grey afternoon: cracked green asphalt with white lines, ONE hoop with a metal backboard and an orange rim with a white nylon net, chain-link fence, trees and parked cars behind.
+
+CHARACTERS: Exactly four real teenage boys of about 16 in t-shirts and shorts stand around the hoop on the left. @Image1 is already striding in from the right, close to the hoop, at the very first frame.
+
+PERFORMANCE: The boys are sweaty and competitive, then stunned. @Image1 is calm, elegant, amused, and looks only at the ball and the hoop. No exaggerated faces.
+
+MOOD: Height wins.
+
+TIMELINE:
+
+[0:00–0:03]
+
+Handheld wide. A boy in a red t-shirt fumbles a pass and the ball bounces away to @Image1. At 0.8s she scoops it up in one long gloved hand without breaking stride, her fingers wrapped around it. In the same continuous movement she takes one long step to the hoop, sweeps her arm up above the rim and at 2.2s, flat-footed, slams the ball straight down INTO the open top of the orange ring. The ball is inside the ring, then inside the white net, stretching it, then drops out of the bottom of the net.
+
+[0:03–0:05]
+
+EXACTLY on the slam the operator does a sudden, aggressive crash zoom in on the rim and her glove, the frame shaking: the orange ball fills the white net and bursts out of the bottom of it, the rim rattles and the net whips up. She lifts her glove straight up and away from the rim. The camera tilts up past the shaking rim to her amused face under the wide hat brim.
+
+[0:05–0:07]
+
+The operator whip pans left with motion blur to the boys in a medium shot: heads tilted far back, staring up at her; the boy in red slowly lowers his arms, one boy takes a step back.
+
+[0:07–0:10]
+
+The operator rapidly zooms back out to the full court: @Image1 walks away from the hoop to the right along the baseline, dusting her gloves together, her dress swinging with each step, the boys turning their heads to follow her. The ball is already rolling slowly along the ground and comes to a stop.
+
+LOGIC RULES: One woman, four boys, one ball, one hoop. The ball goes through the hoop only once, from her hand, from above: first inside the ring, then inside the net, then out below. Her hand and arm stay ABOVE the ring the whole time; her arm is never inside or behind the net. It is a solid orange basketball, the same size all the time; it falls fast with real gravity, and in the last shot it only rolls on the ground. Her feet never leave the ground. The hoop never breaks. She and the boys keep moving naturally; nobody freezes like a statue. PHYSICS: every touch is real contact, hands and objects visibly touch and press before anything moves. Every object has real weight and momentum: things that fall accelerate, hit the ground, bounce once and settle; nothing floats, hovers or slides by itself. Every object stays the same size, shape and count from first frame to last and never pops in, disappears or melts. Each person is one body with two arms and two legs; nobody merges with another person or an object, and nobody is duplicated.
+
+SOUND: NO BGM. No music of any kind: no score, no soundtrack, no instrumental, no underscore, no ambient pad, no drone, no tone bed, no swell, no sting, no humming, no singing, no whistling, no lyrics. Only natural diegetic sounds of what is visible. Sneakers squeaking, the slap of the ball into her glove, a loud rim clang, the rim rattling, the net snapping, the ball bouncing away, distant traffic. Authentic low-quality early-2000s camcorder microphone audio, slightly muffled, with handling noise when the operator moves. No dialogue. No subtitles.
+
+NEGATIVE PROMPT: The ball never falls in front of or beside the rim. No arm through the net. Nobody shoots at the hoop except her. No ball hovering or hanging in mid-air. No pause before the dunk. No jumping. No flying. No talking. No glow, no glowing eyes, no flash, no light burst, no lens flare, no energy, no sparks, no visual effects of any kind. Nobody looks at, poses for or performs for the lens. No object appearing out of nowhere or vanishing. No floating objects. No morphing. No extra limbs, no extra fingers, no merged limbs. No duplicate people. No blood, no gore, no injuries. No character looking directly into the camera. No cuts. No slow motion. No cartoon rendering of the real world. No text, no logos, no watermarks. No extra limbs, no merged bodies, no duplicated characters.
+
+Stable face throughout. Stable character appearance throughout. No morphing. No deformation.

@@ -1,0 +1,45 @@
+REFERENCES
+
+@Image1 — Exact appearance reference for Stark from the reference sheet: one real young man about 1.80 m tall, broad and muscular, short spiky red hair, a nervous worried face, a dark sleeveless top under a red jacket, dark trousers, boots. Preserve 100% of the facial features, body proportions, skin and surface texture, clothing and overall identity from @Image1. Do not redesign or beautify the character. It is a physically real man in a costume in the real world with real weight, real light and real shadows. He is 1.80 metres tall. He does not carry his axe in this scene.
+
+FORMAT: 10 seconds / ONE CONTINUOUS SHOT / 4:3 aspect ratio / 30 FPS.
+
+STYLE: Authentic amateur home video recorded on an early-2000s consumer MiniDV camcorder by a customer standing by the bar. Low-resolution digital footage, visible compression artifacts, digital noise, slightly washed-out colors, imperfect white balance, natural motion blur, limited dynamic range and occasional exposure fluctuations, including a brief auto-exposure pump whenever the camera swings toward a bright light. Raw, unpolished documentary realism. Absolutely no modern cinematic aesthetic, no shallow depth of field, no cinematic color grading.
+
+COLOR: Flat fluorescent store light, bright afternoon window light or grey winter daylight, slightly washed-out colours, the silver hair and the costumes are the brightest things in frame. No cinematic grading.
+
+CAMERA: Entirely handheld by one real person. The operator stands 3 metres from the table at chest height, side-on so both arm-wrestlers are in profile, @Image1 on the left, the bodybuilder on the right with clear empty floor to the right of his stool, the four standing customers visible behind the table the whole time. The operator never walks: every change of framing is an optical zoom or a pan from the same spot. At 2.8s, the exact moment the hand hits the table, the operator fires a sudden crash zoom onto the pinned hands. At 4.0s a rapid zoom back out to the same wide view, wide enough to see a whole body on the floor. At 7.6s a fast crash zoom to a chest-up view of @Image1 with the customers behind him, then hold. Natural human camera shake and breathing sway, imperfect framing, the operator sometimes catches up with the action a beat late, abrupt manual optical zooms in and out with brief focus hunting, fast whip pans with motion blur, spontaneous reframing. No stabilization, no gimbal, no drone, no dolly, no robotic or cinematic tracking movement, no slow motion.
+
+ENVIRONMENT: A real early-2000s neighbourhood sports bar at two in the afternoon, BRIGHT: big front windows behind the operator flood the whole room with white daylight, fluorescent ceiling panels are on, cream-painted walls, pale wood floor, a TV showing a game. Everything and everyone is evenly and brightly lit, no dark corners. One small square wooden table, completely bare. Four real men of about 40 in T-shirts stand in a row right behind the table, each holding a beer bottle, watching. The floor to the right of the table is empty.
+
+CHARACTERS: @Image1 sits on a stool facing ONE huge bodybuilder, a real man of about 35 with enormous arms in a tight white tank top, also on a stool. Their right hands are locked, elbows planted on the bare table.
+
+PERFORMANCE: @Image1 is scared stiff: inner eyebrows pushed high up, wide wet eyes fixed on the bodybuilder's arm, mouth pulled into a trembling grimace, sweat on his forehead, shoulders up at his ears, upper body leaning far back away from the man. The bodybuilder is relaxed and bored with a lazy smirk. After the slam @Image1 is horrified at what he did. The four men go quiet and back off. Small real reactions, nobody performs for the camera.
+
+MOOD: He did not mean to.
+
+TIMELINE:
+
+[0:00–0:02.7]
+
+Wide handheld view. @Image1 is already shaking from head to foot, he shakes his head quickly, looks at the huge arm, swallows, then turns his face away from the man and squeezes his eyes shut. The bodybuilder smirks at him. The locked hands stay upright.
+
+[0:02.7–0:04.0]
+
+At 2.8s, with his eyes shut and his face turned away, @Image1 flinches and his arm drives the bodybuilder's hand down in one fast arc, the back of the bodybuilder's hand hits the wood with a heavy bang, the table jolts. Crash zoom on the pinned hands.
+
+[0:04.0–0:07.6]
+
+The camera zooms back out. The same momentum yanks the bodybuilder's shoulder down, his stool tips over and he falls sideways to the right onto the empty floor with a thud, his whole body in clear view, and lies on his back blinking. All four men behind the table tilt their heads down together to look at him on the floor. @Image1 opens one eye, sees him, and slaps both hands over his mouth.
+
+[0:07.6–0:10]
+
+Crash zoom to @Image1 chest-up: wide horrified eyes over his hands, he bows his head again and again in apology toward the floor. Behind him the four men raise their eyes from the floor to him and together take one slow step backward. Hold.
+
+LOGIC RULES: Exactly two arm-wrestlers, two right hands, each with five fingers. Exactly four men behind the table, the same four from the first frame to the last, always in the same place behind the table. One slam only. Nothing on the table. The bodybuilder falls because his arm is pulled down and his stool tips under him. Nobody is hurt. PHYSICS: every touch is real contact, hands visibly grip and press, never hover. Bodies and objects have real weight and momentum, a fall follows through to the floor and settles. Every person and object exists from the first frame and never pops in or vanishes. Counts and sizes stay the same the whole shot.
+
+SOUND: NO BGM. No music of any kind: no score, no soundtrack, no instrumental, no underscore, no ambient pad, no drone, no tone bed, no swell, no sting, no humming, no singing, no whistling, no lyrics. Only natural diegetic sounds of what is visible. Bar chatter, the TV game, a heavy bang of the hand on wood, the table legs scraping, a stool clattering, a body thud, then silence, one shoe scuffing backward. Authentic low-quality early-2000s camcorder microphone audio, slightly muffled, with handling noise when the operator moves. No dialogue. No subtitles.
+
+NEGATIVE PROMPT: No glow, no flash, no light burst, no lens flare, no sparkles, no magic light, no energy effects, nothing lights up. No actor ever looks at or performs for the lens. No morphing, no extra arms, legs, hands or fingers. No dark room, no night, no underexposed image. No broken table. No glasses on the table. No talking. No character looking directly into the camera. No cuts. No slow motion. No cartoon rendering of the real world. No text, no logos, no watermarks. No extra limbs, no merged bodies, no duplicated characters.
+
+Stable face throughout. Stable character appearance throughout. No morphing. No deformation.

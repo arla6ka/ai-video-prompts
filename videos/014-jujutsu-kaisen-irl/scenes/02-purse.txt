@@ -1,0 +1,45 @@
+REFERENCES
+
+@Image1 — Exact appearance reference for Megumi from the reference sheet: one real slim young man about 1.75 m tall, spiky black hair, a calm serious face, a dark high-collared school uniform, brown boots. Preserve 100% of the facial features, body proportions, skin and surface texture, clothing and overall identity from @Image1. Do not redesign or beautify the character. It is a physically real man in a costume in the real world with real weight, real light and real shadows. He is 1.75 metres tall.
+
+FORMAT: 10 seconds / ONE CONTINUOUS SHOT / 4:3 aspect ratio / 30 FPS.
+
+STYLE: Authentic amateur home video recorded on an early-2000s consumer MiniDV camcorder by a person sitting on a park bench beside the path. Low-resolution digital footage, visible compression artifacts, digital noise, slightly washed-out colors, imperfect white balance, natural motion blur, limited dynamic range and occasional exposure fluctuations, including a brief auto-exposure pump whenever the camera swings toward a bright light. Raw, unpolished documentary realism. Absolutely no modern cinematic aesthetic, no shallow depth of field, no cinematic color grading.
+
+COLOR: Flat overcast daylight in a city park, soft shadows, muted greens, slightly washed-out colours. No cinematic grading.
+
+CAMERA: Entirely handheld by one real person. The operator sits on a bench 5 metres to the SIDE of a straight park path, at chest height, filming across the path so people on it move from left to right and everyone is seen in side profile. At 2.2s a fast whip pan left to @Image1. At 4.5s a whip pan right following the dogs, and at 5.0s, at the instant of the tackle, a sudden crash zoom in on the impact. At 7.0s a rapid zoom out and a pan left to the old woman. The operator never leaves that spot: every move is an optical zoom, a pan or a whip pan from where they stand. Natural human camera shake and breathing sway, imperfect framing, the operator sometimes catches up with the action a beat late, abrupt manual optical zooms in and out with brief focus hunting, fast whip pans with motion blur, spontaneous reframing. No stabilization, no gimbal, no drone, no dolly, no robotic or cinematic tracking movement, no slow motion.
+
+ENVIRONMENT: A real city park in autumn: a straight paved path crossing the frame from left to right, grass on both sides, bare trees, a few joggers far away in the background.
+
+CHARACTERS: On the LEFT of the path @Image1 stands in side profile facing RIGHT, with TWO big dogs sitting at his heels from the first frame, both also in side profile looking right: one big pure-white wolf-like dog and one big pure-black wolf-like dog, real living animals the size of large huskies with real fur, weight and paws. A few metres ahead of him in the middle of the path, ONE old woman in a beige coat with one brown leather handbag on her arm. ONE thief, a real young man in a grey hoodie and jeans.
+
+PERFORMANCE: @Image1 is calm and serious, his eyes locked on the thief running away to the right. The dogs stare at the thief like trained dogs waiting for a command. The old woman is startled, then relieved. The thief is panicked. Real faces, nothing exaggerated. Everyone watches the action, never the camera.
+
+MOOD: Divine Dogs.
+
+TIMELINE:
+
+[0:00–0:02.2]
+
+The old woman walks to the right along the path. The thief runs up beside her, grabs her handbag and yanks it off her arm; she spins half around. He hugs the bag tight against his chest with both arms and sprints away to the right.
+
+[0:02.2–0:04.5]
+
+At 2.2s the operator whip-pans left to @Image1 in side profile, looking right after the thief. He snaps his hands together in front of his chest into a dog-head hand shadow sign. At 3.2s, right after the sign, both dogs spring up and launch to the right down the path, claws scrabbling, stretching into a full gallop.
+
+[0:04.5–0:07]
+
+The operator whips right with the dogs. At 5.0s the black dog leaps and slams both front paws into the thief's back. At that instant the operator crash-zooms in: the thief pitches forward onto the grass, lands on his side and slides to a stop, the bag still clutched in his arms. The white dog plants its front paws on his shoulder and stands over him. He lets go of the bag and raises both hands; the bag rests on the grass beside him.
+
+[0:07–0:10]
+
+At 7.0s the black dog picks the bag up off the grass by its handle. The operator zooms out and pans left with the dog as it trots back with the bag swinging from its mouth to the old woman. She bends and takes the handle with both hands. Hold on them to the end.
+
+LOGIC RULES: Exactly two dogs, one white, one black, and exactly one handbag the whole time. Both dogs are at @Image1's heels from the first frame. The bag is held against the thief's chest during the whole run and the whole fall, it is NEVER thrown and never in the air. The dogs push and pin, they never bite. The thief runs away from @Image1, to the right. Real physics everywhere: every object keeps its exact shape, size and colour from the first frame to the last; objects have real weight and momentum, falling things accelerate down and bounce or roll to a stop; when a hand or body hits something there is visible contact and follow-through; anything handed over actually arrives in the other person's hands and its weight pulls them down; the number of people and objects never changes, nothing appears or disappears.
+
+SOUND: NO BGM. No music of any kind: no score, no soundtrack, no instrumental, no underscore, no ambient pad, no drone, no tone bed, no swell, no sting, no humming, no singing, no whistling, no lyrics. Only natural diegetic sounds of what is visible. Footsteps slapping on pavement, the old woman's short gasp, claws scrabbling then paws thundering on the path, a body thudding into grass, a dog panting. Authentic low-quality early-2000s camcorder microphone audio, slightly muffled, with handling noise when the operator moves. No dialogue. No subtitles.
+
+NEGATIVE PROMPT: No one facing the camera, no dog looking at the lens. No flying bag, no floating bag. No shadow creatures, no smoke, no dogs appearing out of thin air. No biting. No third dog. No glow, no flash, no light burst, no sparks, no energy effect, no aura, no smoke puff, no lens flare, no light-up of any kind. Nobody looks into the lens or performs for the camera. No object appearing from nowhere or popping into frame. No object changing shape, melting or turning into a blob. No morphing faces. No duplicated people, no merged limbs, no extra fingers, no extra arms or legs. No blood, no injuries. No character looking directly into the camera. No cuts. No slow motion. No cartoon rendering of the real world. No text, no logos, no watermarks. No extra limbs, no merged bodies, no duplicated characters.
+
+Stable face throughout. Stable character appearance throughout. No morphing. No deformation.

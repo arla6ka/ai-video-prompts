@@ -1,0 +1,45 @@
+REFERENCES
+
+@Image1 — Exact appearance reference for Gojo from the reference sheet: one real tall slim young man about 1.90 m tall, spiky white hair standing up, a black cloth blindfold tied over his eyes (a blindfold, NOT sunglasses), a relaxed cocky smile, a high-collared dark navy school uniform. Preserve 100% of the facial features, body proportions, skin and surface texture, clothing and overall identity from @Image1. Do not redesign or beautify the character. It is a physically real man in a costume in the real world with real weight, real light and real shadows. He is 1.90 metres tall, taller than everyone around him. The black cloth blindfold stays on over his eyes the whole time, never sunglasses.
+
+FORMAT: 10 seconds / ONE CONTINUOUS SHOT / 4:3 aspect ratio / 30 FPS.
+
+STYLE: Authentic amateur home video recorded on an early-2000s consumer MiniDV camcorder by a student sitting on the bottom row of the bleachers. Low-resolution digital footage, visible compression artifacts, digital noise, slightly washed-out colors, imperfect white balance, natural motion blur, limited dynamic range and occasional exposure fluctuations, including a brief auto-exposure pump whenever the camera swings toward a bright light. Raw, unpolished documentary realism. Absolutely no modern cinematic aesthetic, no shallow depth of field, no cinematic color grading.
+
+COLOR: Hard overhead fluorescent and sodium gym light, slightly washed-out colours, a faint yellow-green cast, shiny varnished wood floor. No cinematic grading.
+
+CAMERA: Entirely handheld by one real person. The operator sits on the bottom bleacher row at the SIDELINE, 3 metres from @Image1 at chest height, filming straight across the court from the side: @Image1 stands LARGE on the RIGHT third of the frame from the knees up, in side profile facing LEFT; the six throwers stand smaller and further away on the LEFT side of the frame, facing RIGHT. At 1.3s, the instant the balls stop in the air, the operator fires a sudden crash zoom in on @Image1's face and the nearest hanging ball. At 3.5s, as the balls drop, a rapid zoom back out to the wide. At 5.5s a fast whip pan right, past @Image1, to the gym teacher, and at 6.0s a second sudden crash zoom in on the teacher until his head and chest fill the frame. The operator never leaves that spot: every move is an optical zoom, a pan or a whip pan from where they stand. Natural human camera shake and breathing sway, imperfect framing, the operator sometimes catches up with the action a beat late, abrupt manual optical zooms in and out with brief focus hunting, fast whip pans with motion blur, spontaneous reframing. No stabilization, no gimbal, no drone, no dolly, no robotic or cinematic tracking movement, no slow motion.
+
+ENVIRONMENT: A real high-school gym with a dodgeball game: a painted centre line on the wooden floor, folded bleachers, basketball hoops, red rubber playground dodgeballs, a gym teacher standing at the right sideline just 3 metres behind @Image1.
+
+CHARACTERS: @Image1 alone on the right half of the court in strict side profile, face and chest turned left toward the students, hands in his trouser pockets. Six real teenage students in a loose uneven row on the left half, facing right, each with one red dodgeball, six clearly DIFFERENT people in grey gym shirts and red shorts: a tall skinny boy with curly black hair, a short stocky boy with a buzz cut, a girl with a blonde ponytail, a boy with long brown hair and glasses, a girl with dark braids, a red-haired boy. ONE gym teacher, a real man in his fifties with a grey moustache, a completely plain grey cotton sweatshirt with no logo, no stripes and no lettering, and a big shiny silver whistle on a black cord held between his lips.
+
+PERFORMANCE: @Image1 is relaxed and bored, chin up, never reacts. Each student throws in their own way, slightly out of sync. Afterwards they straighten up, arms falling to their sides, look at the balls, look at each other, one takes a step back. The teacher stares at @Image1 in side profile, his eyebrows climb, his jaw slowly drops. Real faces, nothing exaggerated. Everyone watches the action, never the camera.
+
+MOOD: Infinity.
+
+TIMELINE:
+
+[0:00–0:01.3]
+
+The throw is already happening on the first frame: arms whipping through one after another, six red balls leaving the students' hands and flying fast from left to right at @Image1, who stands large on the right with his hands in his pockets.
+
+[0:01.3–0:03.5]
+
+At 1.3s the balls slow smoothly over their last half metre and stop dead in the air just in front of him, the nearest one 5 cm from his nose. Exactly then the operator crash-zooms in until @Image1's face in side profile and the nearest ball fill the frame, a thin gap of air between them, the zoom hunting focus for a moment. The balls still spin slowly in place, trembling slightly. At 2.8s he raises one hand and flicks two fingers.
+
+[0:03.5–0:05.5]
+
+At 3.5s, right after the flick, all six balls drop straight down at once with real weight, smack the wooden floor, bounce lower and lower and roll apart. As they drop the operator rapidly zooms back out to the wide: the six students slowly straighten up from their throws, arms dropping to their sides, staring at the balls rolling on the floor, two of them turning to look at each other, the blonde girl taking one step back.
+
+[0:05.5–0:10]
+
+At 5.5s the operator whip-pans right to the gym teacher standing in side profile, staring left at @Image1, the whistle between his lips. At 6.0s the operator crash-zooms in on him, head and chest filling the frame. At 6.8s his jaw drops open and the big silver whistle falls out of his mouth, drops to the end of its cord and bounces and swings on the middle of his chest. He does not move, mouth open, still staring left. Hold on his face to the end.
+
+LOGIC RULES: The students are always on the left and @Image1 always on the right, facing each other; nobody stands behind him in the line of fire. The balls travel only left to right. Exactly six students and exactly six red balls from the first frame to the last, never more. The balls never touch @Image1: they decelerate, hang, then fall with real weight when released. The whistle is in the teacher's lips BEFORE his jaw drops and falls only after. Real physics everywhere: every object keeps its exact shape, size and colour from the first frame to the last; objects have real weight and momentum, falling things accelerate down and bounce or roll to a stop; when a hand or body hits something there is visible contact and follow-through; anything handed over actually arrives in the other person's hands and its weight pulls them down; the number of people and objects never changes, nothing appears or disappears. Nobody is hurt.
+
+SOUND: NO BGM. No music of any kind: no score, no soundtrack, no instrumental, no underscore, no ambient pad, no drone, no tone bed, no swell, no sting, no humming, no singing, no whistling, no lyrics. Only natural diegetic sounds of what is visible. Sneakers squeaking on the wooden floor, six rubber balls whooshing, the whooshes cutting to dead silence while the balls hang, six rubber bounces echoing in the gym, a whistle clinking on its cord. Authentic low-quality early-2000s camcorder microphone audio, slightly muffled, with handling noise when the operator moves. No dialogue. No subtitles.
+
+NEGATIVE PROMPT: No identical students, no twins, no synchronised throw, no students frozen in a bent throwing pose after the balls drop. No brand logo, no sportswear stripes, no lettering on any clothes. No distant tiny teacher. No front view of @Image1, no balls coming from behind. No visible barrier, no blue glow, no ripple in the air. No ball passing through him, vanishing or multiplying. No sunglasses. No glow, no flash, no light burst, no sparks, no energy effect, no aura, no smoke puff, no lens flare, no light-up of any kind. Nobody looks into the lens or performs for the camera. No object appearing from nowhere or popping into frame. No object changing shape, melting or turning into a blob. No morphing faces. No duplicated people, no merged limbs, no extra fingers, no extra arms or legs. No blood, no injuries. No character looking directly into the camera. No cuts. No slow motion. No cartoon rendering of the real world. No text, no logos, no watermarks. No extra limbs, no merged bodies, no duplicated characters.
+
+Stable face throughout. Stable character appearance throughout. No morphing. No deformation.

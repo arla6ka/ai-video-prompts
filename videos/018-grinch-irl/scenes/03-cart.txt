@@ -1,0 +1,50 @@
+REFERENCES
+
+@Image1 — Exact appearance reference for the Grinch from the reference sheet: one real adult performer about 1.80 m tall, thin with long arms and long fingers, in a movie-quality full-body lime-green shaggy fur creature costume, the exact sly green face with heavy brows and a closed-mouth smile, a long curly tuft on top, a red-and-white diagonally striped necktie knotted at the collar, black boots. He is NOT carrying the candy cane from the sheet. Preserve 100% of the facial features, body proportions, skin and surface texture, clothing and overall identity from @Image1. Do not redesign or beautify the character. It is a physically real performer in a costume in the real world with real weight, real light and real shadows. He is 1.80 metres tall, taller than an average adult. He keeps his mouth closed the whole time.
+@Image2 — Exact appearance reference for Max from the reference sheet: one real small scruffy reddish-brown mixed-breed dog the size of a beagle, long floppy ears, a messy tuft of fur on top of his head, a red studded collar. Preserve 100% of the facial features, body proportions, skin and surface texture, clothing and overall identity from @Image2. Do not redesign or beautify the character. It is a physically real dog in the real world with real weight, real light and real shadows. He is a real dog about 40 cm tall at the shoulder.
+
+FORMAT: 10 seconds / ONE CONTINUOUS SHOT / 4:3 aspect ratio / 30 FPS.
+
+STYLE: Authentic amateur home video recorded on an early-2000s consumer MiniDV camcorder by a shopper standing by the store's exit doors. Low-resolution digital footage, visible compression artifacts, digital noise, slightly washed-out colors, imperfect white balance, natural motion blur, limited dynamic range and occasional exposure fluctuations, including a brief auto-exposure pump whenever the camera swings toward a bright light. Raw, unpolished documentary realism. Absolutely no modern cinematic aesthetic, no shallow depth of field, no cinematic color grading.
+
+COLOR: Natural light only: blue winter dusk with warm Christmas bulbs, or warm tungsten indoor lamps, or flat grey winter daylight. Slightly washed-out colours, the lime-green fur is the most saturated thing in frame. No cinematic grading.
+
+CAMERA: Entirely handheld by one real person. The operator is a shopper standing just outside the warehouse store's exit doors at chest height, looking down the sloping parking lot; the edge of a steel cart corral stays in the right foreground. She starts wide. At 5.0s, the moment the snowman box slips off, she crash-zooms onto the box. At 6.5s she zooms out fast and pans after the cart. At 8.5s she whip-pans left to a woman loading her car and holds. Every zoom is a real optical zoom of the handheld camcorder from the operator's fixed spot, never the camera physically flying toward the subject: the background stays compressed and parallel, with a brief focus hunt after each zoom lands. Natural human camera shake and breathing sway, imperfect framing, the operator sometimes catches up with the action a beat late, abrupt manual optical zooms in and out with brief focus hunting, fast whip pans with motion blur, spontaneous reframing. No stabilization, no gimbal, no drone, no dolly, no robotic or cinematic tracking movement, no slow motion.
+
+ENVIRONMENT: A real warehouse club store exit and its huge parking lot on a grey December afternoon: wet asphalt with patches of slush, piles of ploughed snow, rows of cars; the lot slopes gently downhill away from the store.
+
+CHARACTERS: ONE long flat orange platform cart stacked higher than a man with the whole Christmas aisle: boxed artificial trees, wreaths, light sets and ONE big flat cardboard box printed with a snowman picture on the very top, strapped with one bungee cord. @Image1 pushes it. @Image2 sits on the front of the platform. ONE shopper, a real woman in her thirties in a parka, loads grocery bags into her car boot a few rows away.
+
+PERFORMANCE: @Image1 is gleeful and reckless, @Image2 is happy with ears flapping. The shopper is deadpan. Nobody looks at the lens. No exaggerated faces, no open mouths.
+
+MOOD: The sleigh.
+
+TIMELINE:
+
+[0:00–0:02.5]
+
+@Image1 runs out past the camera pushing the towering cart down the slope, @Image2 sitting on the front of the platform, the stack swaying.
+
+[0:02.5–0:05]
+
+At 2.5s he jumps and plants both boots on the cart's rear frame, riding it like a sleigh; the cart picks up speed down the slope, wheels throwing slush, the stack leaning back and forth over every bump. At 4.0s he drags one boot on the asphalt to steer, spraying slush, and the cart curves left; the whole stack leans right, against the turn.
+
+[0:05–0:06.5]
+
+At 5.0s, on the curve, the snowman box on top slides out from under the bungee and tumbles off. At that exact moment the camera crash-zooms onto it: the box hits the wet asphalt corner first, bounces twice end over end, slides through a slush puddle and stops on its side.
+
+[0:06.5–0:08.5]
+
+At 6.5s the camera zooms out fast and pans after the cart: it rolls on down the lot and slows, @Image1 dragging both boots, and stops beside a tiny old hatchback.
+
+[0:08.5–0:10]
+
+At 8.5s the camera whip-pans left to the shopper at her open car boot, holding a grocery bag mid-air, staring slowly from the cart to the snowman box on the asphalt. She blinks once and puts the bag in the boot. The camera holds.
+
+LOGIC RULES: One cart, one stack, one dog, one snowman box that stays one flat cardboard box after it lands, one shopper. The cart keeps all four wheels on the ground and never tips. The stack leans opposite to every turn. Only the snowman box falls. Hands and objects make real contact: fingers visibly close around what they hold, nothing hovers. Every object has real weight and momentum; falls follow through and land, and things that land bounce once and settle. Dust, ash, slush and snow puffs grow from the point of contact over about a second and settle, never pop in. Object counts and sizes stay the same from the first frame to the last. Nothing appears or vanishes.
+
+SOUND: NO BGM. No music of any kind: no score, no soundtrack, no instrumental, no underscore, no ambient pad, no drone, no tone bed, no swell, no sting, no humming, no singing, no whistling, no lyrics. Only natural diegetic sounds of what is visible. Hard plastic cart wheels roaring on wet asphalt, slush hissing, the boxes creaking, the dog's collar jingling, a cardboard box thudding and bouncing, a car boot lid, distant car doors. Authentic low-quality early-2000s camcorder microphone audio, slightly muffled, with handling noise when the operator moves. No dialogue. No subtitles.
+
+NEGATIVE PROMPT: No car crash. No one hit. No inflated snowman, no giant white inflatable figure, nothing inflated. No talking. No glow, no flash, no light burst, no energy effect, no sparkles, no lens flare bloom, no light-up of any kind. No character looking at or performing for the lens. No hand hovering above an object without touching it. No object appearing in a hand from nowhere. No morphing, no prop changing shape. No extra limbs, no extra fingers, no merged bodies, no duplicate people, no second Grinch. No character looking directly into the camera. No cuts. No slow motion. No cartoon rendering of the real world. No text, no logos, no watermarks. No extra limbs, no merged bodies, no duplicated characters.
+
+Stable face throughout. Stable character appearance throughout. No morphing. No deformation.

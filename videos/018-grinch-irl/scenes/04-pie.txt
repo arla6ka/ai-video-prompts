@@ -1,0 +1,45 @@
+REFERENCES
+
+@Image1 — Exact appearance reference for the Grinch from the reference sheet: one real adult performer about 1.80 m tall, thin with long arms and long fingers, in a movie-quality full-body lime-green shaggy fur creature costume, the exact sly green face with heavy brows and a closed-mouth smile, a long curly tuft on top, a red-and-white diagonally striped necktie knotted at the collar, black boots. He is NOT carrying the candy cane from the sheet. Preserve 100% of the facial features, body proportions, skin and surface texture, clothing and overall identity from @Image1. Do not redesign or beautify the character. It is a physically real performer in a costume in the real world with real weight, real light and real shadows. He is 1.80 metres tall, taller than an average adult. He keeps his mouth closed the whole time.
+
+FORMAT: 10 seconds / ONE CONTINUOUS SHOT / 4:3 aspect ratio / 30 FPS.
+
+STYLE: Authentic amateur home video recorded on an early-2000s consumer MiniDV camcorder by the dad of the family standing in his own front doorway. Low-resolution digital footage, visible compression artifacts, digital noise, slightly washed-out colors, imperfect white balance, natural motion blur, limited dynamic range and occasional exposure fluctuations, including a brief auto-exposure pump whenever the camera swings toward a bright light. Raw, unpolished documentary realism. Absolutely no modern cinematic aesthetic, no shallow depth of field, no cinematic color grading.
+
+COLOR: Natural light only: blue winter dusk with warm Christmas bulbs, or warm tungsten indoor lamps, or flat grey winter daylight. Slightly washed-out colours, the lime-green fur is the most saturated thing in frame. No cinematic grading.
+
+CAMERA: Entirely handheld by one real person. The operator is the dad, standing just inside the open front door at chest height, filming out onto the porch and the icy steps; the edge of the door frame stays in the left foreground. He starts wide on the steps. At 2.2s, the moment the boot shoots out on the ice, he crash-zooms onto @Image1. At 5.0s he whip-pans right, through the archway, to the dinner table. At 7.0s he whip-pans back left to the porch and holds. Every zoom is a real optical zoom of the handheld camcorder from the operator's fixed spot, never the camera physically flying toward the subject: the background stays compressed and parallel, with a brief focus hunt after each zoom lands. Natural human camera shake and breathing sway, imperfect framing, the operator sometimes catches up with the action a beat late, abrupt manual optical zooms in and out with brief focus hunting, fast whip pans with motion blur, spontaneous reframing. No stabilization, no gimbal, no drone, no dolly, no robotic or cinematic tracking movement, no slow motion.
+
+ENVIRONMENT: A suburban American front porch at dusk in December: Christmas lights on the railing, a wreath on the door, icy wooden front steps with a little snow, a doormat. To the right of the door, inside the house, an open archway leads to a warm dining room with a set dinner table and tungsten light.
+
+CHARACTERS: @Image1 comes up the steps holding ONE homemade pie in a glass dish with both hands. Inside, at the dinner table: exactly three people, a real mom in her forties in a red sweater, a real grandma in her seventies with glasses and a cardigan, and a real teenage son in a hoodie, forks in hand.
+
+PERFORMANCE: @Image1 is hopeful, then falling, then proud. The family is deadpan. Nobody looks at the lens. No exaggerated faces, no open mouths.
+
+MOOD: He dressed up for dinner.
+
+TIMELINE:
+
+[0:00–0:02.2]
+
+The door swings open. Wide on the steps: @Image1 climbs the icy steps carefully, the pie held out in front of him in both hands.
+
+[0:02.2–0:05]
+
+At 2.2s his lead boot lands on black ice on the top step and shoots forward. At that exact moment the camera crash-zooms onto him. His other leg follows, his back arches, and both arms push the pie straight up above his head, both hands flat under the glass dish. Over about 1.5 seconds he drops in one continuous heavy motion and at 3.6s his rear slams down on the doormat and he ends sitting upright, back vertical, head up and face fully visible below the pie, legs straight out in front of him, with one visible bounce; a small puff of loose snow kicks up from his boots and settles. The pie stays level above his head in both hands.
+
+[0:05–0:07]
+
+At 5.0s the camera whip-pans right through the archway: at the dinner table all three family members have frozen, forks in the air, heads turned toward the door; the grandma's fork stops right at her mouth.
+
+[0:07–0:10]
+
+At 7.0s the camera whip-pans back out to the porch and settles on a medium shot: @Image1 still sits upright on the doormat, his head turned well to the side toward the archway at the right edge of the frame, face in three-quarter profile, eyes fixed on the family off-screen. He lowers the pie into his lap in one hand, and at 8.3s with the other hand tugs his red-and-white striped tie straight and lifts his chin with a small hopeful closed-mouth smile. His head stays turned toward the archway until the end and his eyes never cross the camera.
+
+LOGIC RULES: One performer, one pie in one glass dish that stays in his hands the whole time and never falls, one tie. His bottom hits the doormat and stops there; he never lies on his back and his head is never hidden. The tie is red and white in every light, never blue or purple. Exactly three people at the table. The snow puff grows from the impact. Hands and objects make real contact: fingers visibly close around what they hold, nothing hovers. Every object has real weight and momentum; falls follow through and land, and things that land bounce once and settle. Dust, ash, slush and snow puffs grow from the point of contact over about a second and settle, never pop in. Object counts and sizes stay the same from the first frame to the last. Nothing appears or vanishes.
+
+SOUND: NO BGM. No music of any kind: no score, no soundtrack, no instrumental, no underscore, no ambient pad, no drone, no tone bed, no swell, no sting, no humming, no singing, no whistling, no lyrics. Only natural diegetic sounds of what is visible. A door creak, a boot squeak on ice, a heavy thump on the wooden porch, the glass dish clinking, cutlery going silent, wind, distant TV inside. Authentic low-quality early-2000s camcorder microphone audio, slightly muffled, with handling noise when the operator moves. No dialogue. No subtitles.
+
+NEGATIVE PROMPT: No pie floating above his hands, no hands letting go of the dish, no windmilling arms, no kneeling landing, no lying flat, no feet above his head. No frontal stare into the lens. No pie falling or splattering. No injury. No teleport from standing to sitting, no instant pose change, no smear frames. No talking. No glow, no flash, no light burst, no energy effect, no sparkles, no lens flare bloom, no light-up of any kind. No character looking at or performing for the lens. No hand hovering above an object without touching it. No object appearing in a hand from nowhere. No morphing, no prop changing shape. No extra limbs, no extra fingers, no merged bodies, no duplicate people, no second Grinch. No character looking directly into the camera. No cuts. No slow motion. No cartoon rendering of the real world. No text, no logos, no watermarks. No extra limbs, no merged bodies, no duplicated characters.
+
+Stable face throughout. Stable character appearance throughout. No morphing. No deformation.

@@ -1,0 +1,45 @@
+REFERENCES
+
+@Image1 — Exact appearance reference for Nanami from the reference sheet: one real tall serious man about 1.84 m tall, neat swept blond hair, narrow goggle-like glasses, a beige suit, a blue shirt, a leopard-spot patterned tie, a tired professional face. Preserve 100% of the facial features, body proportions, skin and surface texture, clothing and overall identity from @Image1. Do not redesign or beautify the character. It is a physically real man in a costume in the real world with real weight, real light and real shadows. He is 1.84 metres tall.
+
+FORMAT: 10 seconds / ONE CONTINUOUS SHOT / 4:3 aspect ratio / 30 FPS.
+
+STYLE: Authentic amateur home video recorded on an early-2000s consumer MiniDV camcorder by a coworker sitting at the next desk. Low-resolution digital footage, visible compression artifacts, digital noise, slightly washed-out colors, imperfect white balance, natural motion blur, limited dynamic range and occasional exposure fluctuations, including a brief auto-exposure pump whenever the camera swings toward a bright light. Raw, unpolished documentary realism. Absolutely no modern cinematic aesthetic, no shallow depth of field, no cinematic color grading.
+
+COLOR: Flat fluorescent office light, slightly washed-out colours, a faint greenish tint, late-afternoon window light at the back. No cinematic grading.
+
+CAMERA: Entirely handheld by one real person. The operator sits at the next desk in an office 3 metres away at chest height, filming @Image1 at his desk with the digital wall clock on the wall above him; a CRT monitor edge in the left foreground for the first seconds. At 2.8s, as the digits change, the operator fires a sudden crash zoom in on the wall clock. At 3.6s a rapid zoom back out to @Image1. At 7.5s a fast whip pan back to the manager. The operator never leaves that spot: every move is an optical zoom, a pan or a whip pan from where they stand. Natural human camera shake and breathing sway, imperfect framing, the operator sometimes catches up with the action a beat late, abrupt manual optical zooms in and out with brief focus hunting, fast whip pans with motion blur, spontaneous reframing. No stabilization, no gimbal, no drone, no dolly, no robotic or cinematic tracking movement, no slow motion.
+
+ENVIRONMENT: A real early-2000s office in the late afternoon: grey cubicles, beige CRT monitors, one plain rectangular black digital wall clock with large simple red digits, a water cooler, an elevator door at the back.
+
+CHARACTERS: @Image1 sits at his tidy desk. ONE manager, a real heavy-set man in his forties in a short-sleeve white shirt and a striped tie, carrying one tall stack of about twenty thick cardboard folders.
+
+PERFORMANCE: @Image1 is calm, tired and precise, every move efficient. The manager is pushy, then stunned. Real faces, nothing exaggerated. Everyone watches each other, never the camera.
+
+MOOD: Five o'clock.
+
+TIMELINE:
+
+[0:00–0:02.8]
+
+The digital wall clock reads 4:59. The manager walks up and drops the tall stack of folders on @Image1's desk with a heavy thump; the stack wobbles, loose papers riffle. He taps the top folder with one finger.
+
+[0:02.8–0:05]
+
+At 2.8s the digits change from 4:59 to exactly 5:00 and stay on 5:00. The operator crash-zooms in on the digits, focus hunting. At 3.6s a rapid zoom back out: @Image1 is already standing up, chair rolling back behind him. In one smooth move he takes off his glasses, folds them into his breast pocket and pulls his patterned tie loose with one finger.
+
+[0:05–0:07.5]
+
+At 5.0s @Image1 slides both hands under the whole stack, lifts it with real effort and pushes it flat into the manager's arms. The weight drives the manager's arms down and he staggers back one step; two folders slide off the top and slap onto the carpet. @Image1 lifts his jacket off the chair and walks past the operator toward the elevator, out of frame.
+
+[0:07.5–0:10]
+
+At 7.5s the operator whip-pans back to the manager standing alone holding the heavy stack, arms sagging, mouth half open, staring at the elevator. One loose sheet of paper slides off the top and drifts to the floor. Hold on him to the end.
+
+LOGIC RULES: One Nanami, one manager, one stack of folders the same size the whole time. The clock goes only from 4:59 to 5:00 and it shows 5:00 for the rest of the shot. The stack is heavy: it pulls arms down. No weapon. Real physics everywhere: every object keeps its exact shape, size and colour from the first frame to the last; objects have real weight and momentum, falling things accelerate down and bounce or roll to a stop; when a hand or body hits something there is visible contact and follow-through; anything handed over actually arrives in the other person's hands and its weight pulls them down; the number of people and objects never changes, nothing appears or disappears.
+
+SOUND: NO BGM. No music of any kind: no score, no soundtrack, no instrumental, no underscore, no ambient pad, no drone, no tone bed, no swell, no sting, no humming, no singing, no whistling, no lyrics. Only natural diegetic sounds of what is visible. Office hum, keyboards clacking, the folders thumping on the desk, one loud clock click, a chair rolling, folders slapping the carpet, an elevator ding far away. Authentic low-quality early-2000s camcorder microphone audio, slightly muffled, with handling noise when the operator moves. No dialogue. No subtitles.
+
+NEGATIVE PROMPT: No weapon, no blade, no fight. No analog clock, no clock hands, no garbled digits, no other time than 4:59 and 5:00. No talking. No glow, no flash, no light burst, no sparks, no energy effect, no aura, no smoke puff, no lens flare, no light-up of any kind. Nobody looks into the lens or performs for the camera. No object appearing from nowhere or popping into frame. No object changing shape, melting or turning into a blob. No morphing faces. No duplicated people, no merged limbs, no extra fingers, no extra arms or legs. No blood, no injuries. No character looking directly into the camera. No cuts. No slow motion. No cartoon rendering of the real world. No text, no logos, no watermarks. No extra limbs, no merged bodies, no duplicated characters.
+
+Stable face throughout. Stable character appearance throughout. No morphing. No deformation.

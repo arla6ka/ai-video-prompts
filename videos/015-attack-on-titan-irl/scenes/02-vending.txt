@@ -1,0 +1,45 @@
+REFERENCES
+
+@Image1 — Exact appearance reference for Annie from the reference sheet: one real small young woman about 1.53 m tall, blonde hair in a messy bun, cold blue eyes, a blank expression, a white hoodie under a short brown jacket, white trousers, leather straps, boots. Preserve 100% of the facial features, body proportions, skin and surface texture, clothing and overall identity from @Image1. Do not redesign or beautify the character. It is a physically real woman in a costume in the real world with real weight, real light and real shadows. She is 1.53 metres tall.
+
+FORMAT: 10 seconds / ONE CONTINUOUS SHOT / 4:3 aspect ratio / 30 FPS.
+
+STYLE: Authentic amateur home video recorded on an early-2000s consumer MiniDV camcorder by a student filming in a school hallway. Low-resolution digital footage, visible compression artifacts, digital noise, slightly washed-out colors, imperfect white balance, natural motion blur, limited dynamic range and occasional exposure fluctuations, including a brief auto-exposure pump whenever the camera swings toward a bright light. Raw, unpolished documentary realism. Absolutely no modern cinematic aesthetic, no shallow depth of field, no cinematic color grading.
+
+COLOR: Flat fluorescent light or grey daylight, slightly washed-out colours. No cinematic grading.
+
+CAMERA: Entirely handheld by one real person. A student stands against the opposite wall 4 metres from a snack vending machine at chest height, filming its front at a slight diagonal: the machine in the middle of the frame with empty floor on its left, @Image1 on its right side, a janitor mopping close behind her on the right, 3 metres away. The operator never walks and never moves position: every zoom is an abrupt manual optical zoom from this one spot, with brief focus hunting, and every reframe is a handheld pan or whip from the same spot. Natural human camera shake and breathing sway, imperfect framing, the operator sometimes catches up with the action a beat late, abrupt manual optical zooms in and out with brief focus hunting, fast whip pans with motion blur, spontaneous reframing. No stabilization, no gimbal, no drone, no dolly, no robotic or cinematic tracking movement, no slow motion.
+
+ENVIRONMENT: A real early-2000s school hallway: grey lockers, a speckled linoleum floor, fluorescent ceiling panels, a tall heavy snack vending machine with bare brown sheet-metal sides, standing free with space on both sides. Behind its big glass window, metal spirals hold small clear see-through plastic bags of yellow popcorn, every bag identical, transparent and completely blank, with no label and no printing. The window reaches almost down to the black dispenser flap at the bottom.
+
+CHARACTERS: @Image1 stands at the right side of the vending machine, facing its right metal side panel. ONE janitor, a real man in his fifties in a grey work shirt, mopping on the right.
+
+PERFORMANCE: @Image1 is blank and done with everything; she never changes expression. The janitor is calm, then wary. Nobody ever faces or looks toward the operator; their eyes stay on each other or on what they are doing.
+
+MOOD: Out of patience.
+
+TIMELINE:
+
+[0:00–0:02.5]
+
+One clear bag of popcorn hangs stuck on the end of its spiral behind the glass, over an empty column. @Image1 taps the glass twice with a finger, looks at the bag, sighs, and takes one step back to the right of the machine.
+
+[0:02.5–0:05]
+
+At 2.5s she plants her left foot, turns her hip and whips her right leg into one fast, heavy roundhouse kick. Her shin slams into the RIGHT METAL SIDE PANEL with a huge metal boom and dents it. The whole heavy machine tips to the left away from her kick, its right feet lifting a hand's width off the floor, every bag inside swings, then it falls back onto its feet with a floor-shaking slam. At the moment of the hit the camera makes an abrupt, shaky crash zoom onto the glass window and the stuck bag: as the machine slams down, the bag shakes loose and drops straight down BEHIND the glass, reflections on the glass passing over it, the same size as the other bags the whole way, and disappears down behind the bottom edge of the window.
+
+[0:05–0:07.5]
+
+At 5.0s the camera zooms back out fast and whips right to the janitor: he flinches, jerks upright with the mop in his hands, stares at the machine, then hurriedly drags his yellow bucket two steps backwards away from @Image1.
+
+[0:07.5–0:10]
+
+At 7.5s the camera whips back: @Image1 bends down, pushes her hand into the dispenser flap, pulls out the clear bag of popcorn, and walks away to the right tearing it open and eating. Hold.
+
+LOGIC RULES: One kick. Her shin hits only the metal side panel, never the glass and never passes through anything. The machine moves only because of the hit, tips away from her and drops back with its full weight. The glass is closed and does not crack; the bag is always inside the machine, behind the glass, until her hand pulls it out of the flap. Exactly one bag falls, straight after the slam. Real physics throughout: hands and bodies make real contact, objects have real weight and momentum, every impact follows through and settles, nothing pops in, teleports or disappears. Object counts and sizes never change. Exactly the people described, no duplicates. Nobody is hurt.
+
+SOUND: NO BGM. No music of any kind: no score, no soundtrack, no instrumental, no underscore, no ambient pad, no drone, no tone bed, no swell, no sting, no humming, no singing, no whistling, no lyrics. Only natural diegetic sounds of what is visible. A finger tapping glass, a huge metal boom, the machine slamming back on the floor, glass rattling, a bag dropping into the tray, a mop clatter, bucket wheels, fluorescent hum. Authentic low-quality early-2000s camcorder microphone audio, slightly muffled, with handling noise when the operator moves. No dialogue. No subtitles.
+
+NEGATIVE PROMPT: No glow, no flash, no light burst, no sparks, no energy effects, no magic, no lens flare, no light-ups. No actor looks at, smiles at or performs for the lens. No morphing, no extra limbs, no extra fingers, no merged bodies. No slow motion kick, no broken glass, no leg through the glass, no bag in front of the glass, no readable text, no labels, no logos, no brand names anywhere. No character looking directly into the camera. No cuts. No slow motion. No cartoon rendering of the real world. No text, no logos, no watermarks. No extra limbs, no merged bodies, no duplicated characters.
+
+Stable face throughout. Stable character appearance throughout. No morphing. No deformation.

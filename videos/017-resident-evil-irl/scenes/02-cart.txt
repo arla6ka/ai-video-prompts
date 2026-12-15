@@ -1,0 +1,45 @@
+REFERENCES
+
+@Image1 — Exact appearance reference for Mr. X from the reference sheet: one real huge bald man about 2.20 m tall and very broad, pale grey skin, a blank stern face, a long dark green-grey leather trench coat with a shoulder cape and a belt, black leather gloves, black buckled boots, a dark grey fedora hat. Preserve 100% of the facial features, body proportions, skin and surface texture, clothing and overall identity from @Image1. Do not redesign or beautify the character. It is a physically real man in a costume in the real world with real weight, real light and real shadows. He is 2.20 metres tall, a full head and shoulders taller than everyone around him, and very heavy. He always moves at the same slow heavy pace and never shows emotion.
+
+FORMAT: 10 seconds / ONE CONTINUOUS SHOT / 4:3 aspect ratio / 30 FPS.
+
+STYLE: Authentic amateur home video recorded on an early-2000s consumer MiniDV camcorder by a shopper standing by the bread shelf across from the dairy coolers. Low-resolution digital footage, visible compression artifacts, digital noise, slightly washed-out colors, imperfect white balance, natural motion blur, limited dynamic range and occasional exposure fluctuations, including a brief auto-exposure pump whenever the camera swings toward a bright light. Raw, unpolished documentary realism. Absolutely no modern cinematic aesthetic, no shallow depth of field, no cinematic color grading.
+
+COLOR: Flat fluorescent light or grey daylight, slightly washed-out colours, a faint greenish tint under fluorescent tubes. No cinematic grading.
+
+CAMERA: Entirely handheld by one real person. The operator stands 4 metres away at chest height, filming the cart and the man side-on in profile, and never leaves that spot. Every zoom is a real optical zoom from the operator's fixed spot, not a camera physically moving closer: the background stays compressed and the operator never walks. Natural human camera shake and breathing sway, imperfect framing, the operator sometimes catches up with the action a beat late, abrupt manual optical zooms in and out with brief focus hunting, fast whip pans with motion blur, spontaneous reframing. No stabilization, no gimbal, no drone, no dolly, no robotic or cinematic tracking movement, no slow motion.
+
+ENVIRONMENT: A real early-2000s American supermarket on a weekday: the wide back aisle in front of a long wall of dairy coolers, white tiled floor, bright fluorescent tubes.
+
+CHARACTERS: Everything happens left to right. LEFT: ONE teenage boy of about 16, a real person in a red hoodie and jeans, rides a full metal shopping cart toward the right, both feet on its back rail, already rolling at full speed at the very first frame. RIGHT: @Image1 is already in the cart's path at the very first frame, facing left toward the cart. The order on screen is always: the boy, then the cart, then @Image1; none of them hides another.
+
+PERFORMANCE: @Image1 is completely calm and blank, looking down at the cart. The boy is having fun, then frozen. No exaggerated faces. Nobody ever looks toward the operator.
+
+MOOD: The unstoppable man.
+
+TIMELINE:
+
+[0:00–0:02]
+
+Handheld side view, the camera panning fast to keep up. The boy on the cart speeds in from the left at sprinting speed, wheels rattling hard, hair and hoodie blown back. @Image1 takes one heavy step and plants himself in the cart's path.
+
+[0:02–0:04]
+
+At 1.8s the front of the cart smashes head-on into @Image1's shins at full speed with a violent metal crash. The cart stops dead in an instant, its back wheels kick up high off the floor and slam down, the boy is thrown forward over the handle, and four oranges fly out over the front and scatter across the tiles. @Image1's feet do not move. In the SAME instant as the crash the jolt throws the fedora clean off his head: it tumbles down through the air in front of his coat and lands on the tiles by his boots in half a second, leaving his bald head bare. EXACTLY on the crash the operator does a sudden, aggressive crash zoom in to @Image1 from the knees up and the front of the cart, the whole frame shaking.
+
+[0:04–0:06]
+
+The camera, still zoomed in, jerks down to the fedora lying on the tiles beside his black boots. His gloved hand comes straight down into the frame and grips the brim.
+
+[0:06–0:10]
+
+The camera tilts up with the hat in his hand as he straightens, to a medium shot of him from the waist up: he sets the fedora back on his bald head with one hand, tugs the brim down once and lowers his arm, blank-faced, looking down at the boy. At 8.0s the operator rapidly zooms back out to the side view of both: @Image1 stands still in front of the stopped cart while the boy steps off and backs away to the left, quicker and quicker. The camera holds, breathing sway only.
+
+LOGIC RULES: One Mr. X, one boy, one cart, one fedora, four oranges. The front of the cart touches Mr. X's shins at the crash. Mr. X is far heavier than the cart: the cart stops, he does not. The hat leaves his head completely in the moment of the crash, never slides over his face, never sticks to him, falls only once, fast, like a real felt hat, and comes up only in his hand. PHYSICS: every touch is real contact, hands and objects visibly touch and press before anything moves. Every object has real weight and momentum: things that fall accelerate, hit the ground, bounce once and settle; nothing floats, hovers or slides by itself. Every object stays the same size, shape and count from first frame to last and never pops in, disappears or melts. Each person is one body with two arms and two legs; nobody merges with another person or an object, and nobody is duplicated.
+
+SOUND: NO BGM. No music of any kind: no score, no soundtrack, no instrumental, no underscore, no ambient pad, no drone, no tone bed, no swell, no sting, no humming, no singing, no whistling, no lyrics. Only natural diegetic sounds of what is visible. Fast rattling cart wheels, a violent metal crash, the boy's grunt, oranges thudding and rolling, the soft pat of the hat, leather creaking, fridge hum. Authentic low-quality early-2000s camcorder microphone audio, slightly muffled, with handling noise when the operator moves. No dialogue. No subtitles.
+
+NEGATIVE PROMPT: No slow cart. No fighting. No talking. Mr. X never stumbles or steps back. No cart passing through him or past his side. No hat covering his face, rising upward or hanging in mid-air. No glow, no glowing eyes, no flash, no light burst, no lens flare, no energy, no sparks, no visual effects of any kind. Nobody looks at, poses for or performs for the lens. No object appearing out of nowhere or vanishing. No floating objects. No morphing. No extra limbs, no extra fingers, no merged limbs. No duplicate people. No blood, no gore, no injuries. No character looking directly into the camera. No cuts. No slow motion. No cartoon rendering of the real world. No text, no logos, no watermarks. No extra limbs, no merged bodies, no duplicated characters.
+
+Stable face throughout. Stable character appearance throughout. No morphing. No deformation.

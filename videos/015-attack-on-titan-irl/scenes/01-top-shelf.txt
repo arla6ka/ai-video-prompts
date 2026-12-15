@@ -1,0 +1,45 @@
+REFERENCES
+
+@Image1 — Exact appearance reference for the scout from the reference sheet: one real young man about 1.70 m tall, shoulder-length dark brown hair tied back, intense green eyes, a short brown jacket with a wings emblem, white trousers, many brown leather straps, knee-high boots, and the metal vertical-maneuvering gear on his hips with two gas canisters and two blade boxes. Preserve 100% of the facial features, body proportions, skin and surface texture, clothing and overall identity from @Image1. Do not redesign or beautify the character. It is a physically real man in a costume in the real world with real weight, real light and real shadows. He is 1.70 metres tall.
+
+FORMAT: 10 seconds / ONE CONTINUOUS SHOT / 4:3 aspect ratio / 30 FPS.
+
+STYLE: Authentic amateur home video recorded on an early-2000s consumer MiniDV camcorder by a shopper in the aisle of a warehouse store. Low-resolution digital footage, visible compression artifacts, digital noise, slightly washed-out colors, imperfect white balance, natural motion blur, limited dynamic range and occasional exposure fluctuations, including a brief auto-exposure pump whenever the camera swings toward a bright light. Raw, unpolished documentary realism. Absolutely no modern cinematic aesthetic, no shallow depth of field, no cinematic color grading.
+
+COLOR: Flat fluorescent light or grey daylight, slightly washed-out colours. No cinematic grading.
+
+CAMERA: Entirely handheld by one real person. A shopper stands in the middle of the aisle 6 metres behind @Image1 at chest height, filming straight up the aisle with a lot of bright white ceiling in the upper half of the frame: @Image1 in the middle of the aisle in the lower half, the rack with the paper towels on the right, a store employee with a ladder at the far end. The operator never walks and never moves position: every zoom is an abrupt manual optical zoom from this one spot, with brief focus hunting, and every reframe is a handheld pan or whip from the same spot. Natural human camera shake and breathing sway, imperfect framing, the operator sometimes catches up with the action a beat late, abrupt manual optical zooms in and out with brief focus hunting, fast whip pans with motion blur, spontaneous reframing. No stabilization, no gimbal, no drone, no dolly, no robotic or cinematic tracking movement, no slow motion.
+
+ENVIRONMENT: A real warehouse club store aisle: steel pallet racks with orange beams on both sides, a pallet of paper towel packs on a rack shelf 4 metres up on the right, a bright white ceiling with one big steel girder crossing above the middle of the aisle, fluorescent lights, concrete floor, an empty shopping cart on the right.
+
+CHARACTERS: @Image1 stands in the middle of the aisle, back three-quarters to the operator. ONE store employee, a real man in a red vest, at the far end, standing beside a tall orange rolling ladder in side profile, both hands on its rail.
+
+PERFORMANCE: @Image1 is focused and intense, like going into battle, deadly serious about paper towels. The employee is deadpan and looks only at the shopping cart and the ladder. Nobody ever faces or looks toward the operator; their eyes stay on each other or on what they are doing.
+
+MOOD: Getting the top shelf.
+
+TIMELINE:
+
+[0:00–0:02]
+
+@Image1 looks up at the paper towels, bends his knees and leans back. Far away the employee pushes the rolling ladder toward him.
+
+[0:02–0:05]
+
+At 2.0s a steel hook shoots from his hip gear straight up with a loud gas hiss and clamps onto the ceiling girder above the aisle with a clank. ONE thick black cable, as thick as a broom handle, now runs from his hip to the girder, a bold black straight line against the white ceiling. The cable jerks tight, his hips are yanked up first, his head, arms and legs lag behind and dangle, and he swings on it like a man on a rope swing, fast and heavy, up to the right onto the shelf. At 3.5s both boots slam onto the shelf edge and it shakes; at that exact moment the camera makes an abrupt, shaky crash zoom up onto him, so he fills the frame, one hand gripping the rack post.
+
+[0:05–0:07.5]
+
+At 5.0s he grabs one pack of paper towels under his arm, steps off and swings back down on the same black cable. The camera zooms back out fast; his boots hit the concrete with a heavy thud, he skids one step, knees bending deep, and dumps the pack into the cart, which rolls a little from the weight.
+
+[0:07.5–0:10]
+
+At 7.5s the camera makes an abrupt zoom past him to the employee at the far end. The employee, in side profile, looks at the cart, shakes his head once, turns his back and walks away to the left pushing the rolling ladder in front of him, its wheels turning, until he is nearly out of the aisle.
+
+LOGIC RULES: The thick black cable is visible in every frame while he is off the floor, attached at his hip and at the girder, straight and tight under his weight. He swings in an arc below the girder; he never floats, jumps or flies. One hook, one cable, one pack of paper towels. The girder and the racks do not break. The ladder moves only because the employee walks and pushes it. Real physics throughout: hands and bodies make real contact, objects have real weight and momentum, every impact follows through and settles, nothing pops in, teleports or disappears. Object counts and sizes never change. Exactly the people described, no duplicates. Nobody is hurt.
+
+SOUND: NO BGM. No music of any kind: no score, no soundtrack, no instrumental, no underscore, no ambient pad, no drone, no tone bed, no swell, no sting, no humming, no singing, no whistling, no lyrics. Only natural diegetic sounds of what is visible. A sharp gas hiss, the cable reel whirring, a loud metal clank, boots slamming on steel, a heavy landing thud, cart wheels rattling, ladder wheels rolling, store hum. Authentic low-quality early-2000s camcorder microphone audio, slightly muffled, with handling noise when the operator moves. No dialogue. No subtitles.
+
+NEGATIVE PROMPT: No glow, no flash, no light burst, no sparks, no energy effects, no magic, no lens flare, no light-ups. No actor looks at, smiles at or performs for the lens. No morphing, no extra limbs, no extra fingers, no merged bodies. No blades drawn. No flying, no hovering, no invisible cable. No character looking directly into the camera. No cuts. No slow motion. No cartoon rendering of the real world. No text, no logos, no watermarks. No extra limbs, no merged bodies, no duplicated characters.
+
+Stable face throughout. Stable character appearance throughout. No morphing. No deformation.

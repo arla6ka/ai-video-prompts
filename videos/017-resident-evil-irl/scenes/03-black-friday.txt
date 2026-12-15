@@ -1,0 +1,45 @@
+REFERENCES
+
+@Image1 — Exact appearance reference for the zombie from the reference sheet: one real actor in clean zombie makeup, about 1.75 m tall, pale grey-blue skin, milky tired eyes, messy hair, a torn dirty white shirt and grey trousers, slumped shoulders. Preserve 100% of the facial features, body proportions, skin and surface texture, clothing and overall identity from @Image1. Do not redesign or beautify the character. It is a physically real man in makeup in the real world with real weight, real light and real shadows. He is 1.75 metres tall and moves slowly and stiffly. No blood and no wounds, ever.
+
+FORMAT: 10 seconds / ONE CONTINUOUS SHOT / 4:3 aspect ratio / 30 FPS.
+
+STYLE: Authentic amateur home video recorded on an early-2000s consumer MiniDV camcorder by a store employee standing inside near the entrance. Low-resolution digital footage, visible compression artifacts, digital noise, slightly washed-out colors, imperfect white balance, natural motion blur, limited dynamic range and occasional exposure fluctuations, including a brief auto-exposure pump whenever the camera swings toward a bright light. Raw, unpolished documentary realism. Absolutely no modern cinematic aesthetic, no shallow depth of field, no cinematic color grading.
+
+COLOR: Flat fluorescent light or grey daylight, slightly washed-out colours, a faint greenish tint under fluorescent tubes. No cinematic grading.
+
+CAMERA: Entirely handheld by one real person. The operator stands inside the store 3 metres from the glass sliding doors at chest height, slightly to the left of the doorway, and never leaves that spot. Every zoom is a real optical zoom from the operator's fixed spot, not a camera physically moving closer: the background stays compressed and the operator never walks. Natural human camera shake and breathing sway, imperfect framing, the operator sometimes catches up with the action a beat late, abrupt manual optical zooms in and out with brief focus hunting, fast whip pans with motion blur, spontaneous reframing. No stabilization, no gimbal, no drone, no dolly, no robotic or cinematic tracking movement, no slow motion.
+
+ENVIRONMENT: A real early-2000s big-box electronics store on Black Friday at dawn: glass sliding entrance doors, a red sale banner above them, a waist-high pallet of boxed televisions on the floor inside, immediately to the RIGHT of the doors, bright fluorescent light inside, grey dawn and a parking lot outside. Each TV box is plain cardboard with a large printed picture of a flat television on its side and no words.
+
+CHARACTERS: @Image1 stands at the very front of the line outside, both grey hands pressed flat on the glass, his tired face tipped down and to the side. Behind him a crowd of exactly eight real shoppers in winter jackets of different colours, every one of them staring sideways at the TV pallet on the right.
+
+PERFORMANCE: @Image1 is slow, tired and lost; his eyes are always on the floor, on his own hands or on the shoppers passing beside him. The shoppers are frantic and greedy and see only the TV boxes. Nobody reacts to him being a zombie. Nobody ever looks toward the operator. No exaggerated faces.
+
+MOOD: Who's the real zombie.
+
+TIMELINE:
+
+[0:00–0:02]
+
+Handheld medium shot of @Image1 pressed against the glass, the impatient crowd shoving behind him. The doors slide open and his hands slip off the glass.
+
+[0:02–0:05]
+
+At 1.8s the shoppers burst through. A big bald man in an orange jacket rams his shoulder into @Image1's shoulder, and @Image1 is spun all the way round on the spot, arms swinging loose, and staggers. EXACTLY on that shoulder hit the operator does a sudden, aggressive crash zoom in on @Image1, the frame shaking. The shoppers stream past both sides of him and out of frame, knocking him left and right; he sways, his head turning slowly after them.
+
+[0:05–0:07]
+
+The operator whip pans right with motion blur to the pallet beside the doors: the big man in the orange jacket and a woman in a pink jacket both grip the same TV box and yank it hard back and forth, the box jerking a full arm's length each way, both leaning back with their whole weight.
+
+[0:07–0:10]
+
+The operator whip pans left again, back to the doorway, the same medium framing as the opening: @Image1 stands just inside the open doors, from the knees up, filling the frame, looking down at his own empty grey hands. At 8.0s one last shopper, a woman in a yellow jacket, runs in from behind and bumps hard past his shoulder; he is turned a half-turn by the bump and, with his head hanging, slowly shuffles off after her to the right, toward the pallet. The camera follows him a little, handheld.
+
+LOGIC RULES: One zombie, nine shoppers in total, two glass doors. Shoppers run around him; nobody passes through him. Each shoulder hit is real contact that turns his body. The TV box moves only while hands grip it. The doors slide on their track and stay intact. PHYSICS: every touch is real contact, hands and objects visibly touch and press before anything moves. Every object has real weight and momentum: things that fall accelerate, hit the ground, bounce once and settle; nothing floats, hovers or slides by itself. Every object stays the same size, shape and count from first frame to last and never pops in, disappears or melts. Each person is one body with two arms and two legs; nobody merges with another person or an object, and nobody is duplicated.
+
+SOUND: NO BGM. No music of any kind: no score, no soundtrack, no instrumental, no underscore, no ambient pad, no drone, no tone bed, no swell, no sting, no humming, no singing, no whistling, no lyrics. Only natural diegetic sounds of what is visible. Doors sliding, a stampede of sneakers and boots, jackets rustling, panting, a heavy shoulder thud, cardboard scraping, a soft slow groan, store beeps. Authentic low-quality early-2000s camcorder microphone audio, slightly muffled, with handling noise when the operator moves. No dialogue. No subtitles.
+
+NEGATIVE PROMPT: No eye contact with the operator from anyone. No biting. No horror. No talking. No punching. No dark frame, nobody blocking the lens. No glow, no glowing eyes, no flash, no light burst, no lens flare, no energy, no sparks, no visual effects of any kind. Nobody looks at, poses for or performs for the lens. No object appearing out of nowhere or vanishing. No floating objects. No morphing. No extra limbs, no extra fingers, no merged limbs. No duplicate people. No blood, no gore, no injuries. No character looking directly into the camera. No cuts. No slow motion. No cartoon rendering of the real world. No text, no logos, no watermarks. No extra limbs, no merged bodies, no duplicated characters.
+
+Stable face throughout. Stable character appearance throughout. No morphing. No deformation.

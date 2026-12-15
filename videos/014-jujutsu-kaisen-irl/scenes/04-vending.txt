@@ -1,0 +1,49 @@
+REFERENCES
+
+@Image1 — Exact appearance reference for Yuji from the reference sheet: one real fit young man about 1.73 m tall, short pink spiky hair, a friendly face, a dark school uniform with a bright red hood at the collar, white sneakers. Preserve 100% of the facial features, body proportions, skin and surface texture, clothing and overall identity from @Image1. Do not redesign or beautify the character. It is a physically real man in a costume in the real world with real weight, real light and real shadows. He is 1.73 metres tall.
+
+FORMAT: 10 seconds / ONE CONTINUOUS SHOT / 4:3 aspect ratio / 30 FPS.
+
+STYLE: Authentic amateur home video recorded on an early-2000s consumer MiniDV camcorder by a student leaning on the lockers across the hallway. Low-resolution digital footage, visible compression artifacts, digital noise, slightly washed-out colors, imperfect white balance, natural motion blur, limited dynamic range and occasional exposure fluctuations, including a brief auto-exposure pump whenever the camera swings toward a bright light. Raw, unpolished documentary realism. Absolutely no modern cinematic aesthetic, no shallow depth of field, no cinematic color grading.
+
+COLOR: Flat fluorescent school-hallway light, slightly washed-out colours, a faint greenish tint, shiny linoleum floor. No cinematic grading.
+
+CAMERA: Entirely handheld by one real person. The operator leans on the lockers across the hallway 4 metres away at chest height, filming diagonally so the machine's side and @Image1 are both in frame. At 1.2s, the instant his fist hits the side of the machine, the operator flinches and fires a sudden crash zoom in on the fist and the dent. At 2.2s a rapid zoom back out to the whole machine. At 5.0s a fast whip pan left to two students standing at the lockers, ending close on them, heads and chests filling the frame. At 7.2s a whip pan back right to @Image1, ending with a quick zoom in on his grinning face and full arms. The operator never leaves that spot: every move is an optical zoom, a pan or a whip pan from where they stand. Natural human camera shake and breathing sway, imperfect framing, the operator sometimes catches up with the action a beat late, abrupt manual optical zooms in and out with brief focus hunting, fast whip pans with motion blur, spontaneous reframing. No stabilization, no gimbal, no drone, no dolly, no robotic or cinematic tracking movement, no slow motion.
+
+ENVIRONMENT: A real early-2000s school hallway: grey lockers, linoleum floor, one heavy old snack vending machine against the wall with a glass front and a thick smooth side wall of rigid painted steel like a fridge door, rows of metal spirals full of plain single-colour chip bags with no printing. Two students stand at the lockers 3 metres to the left of the machine.
+
+CHARACTERS: @Image1 beside the machine. TWO students: a boy sipping through a straw from a small plain white juice carton with no printing, and a girl hugging exactly ONE thick closed dark-red hardcover book upright against her chest with both arms, the cover facing out; both standing still in side profile, bodies and eyes turned to the right toward the machine.
+
+PERFORMANCE: @Image1 is focused, then happy and completely innocent. The two students are deadpan, then their eyes go wide. Real faces, nothing exaggerated. Everyone watches the machine, never the camera.
+
+MOOD: Black Flash.
+
+TIMELINE:
+
+[0:00–0:01.2]
+
+@Image1 stands at the machine's steel side wall, feet planted wide, right fist already pulled back to his hip, shoulders turning. At 1.2s he drives one straight punch into the steel side wall, hips and shoulder rotating through.
+
+[0:01.2–0:02.2]
+
+His flat closed knuckles land square on the steel and the panel buckles inward into one smooth shallow round dent the size of a dinner plate, like a dent in a car door, the paint cracking in a thin ring around it. His closed fist rests flat at the bottom of the bowl. The operator crash-zooms in on it. The whole heavy machine rocks away and slams back down with weight, the camera jolting.
+
+[0:02.2–0:05]
+
+At 2.2s the operator zooms rapidly back out: he pulls his fist back while behind the glass the snacks tumble off the spirals row after row into the tray, pile up and spill over onto the floor in a big heap around his sneakers. The dent stays.
+
+[0:05–0:07.2]
+
+At 5.0s the operator whip-pans left to the two students, close, in side profile, staring right at the machine. The boy has stopped mid-sip, the straw slips out of his mouth. At 5.9s the girl's arms go slack and her one closed red book slides straight down her front out of the frame and slaps the floor. Neither looks down, neither moves.
+
+[0:07.2–0:10]
+
+At 7.2s the operator whip-pans back right: @Image1 crouches in the heap, scooping big armfuls of snacks against his chest, bags sliding off and falling back. At 8.3s the operator zooms in quickly on his big happy grin over the armful, his eyes on the snacks. Hold on him to the end.
+
+LOGIC RULES: One punch, one machine, one dent that stays exactly where the fist hit. The steel is thick and rigid. The machine stays upright, the glass does not break. The snacks fall with gravity, row by row, never appear from nowhere. The girl has exactly one closed red book, the same from the first frame, and it falls once. The students stay standing where they are, they never walk. Real physics everywhere: every object keeps its exact shape, size and colour from the first frame to the last; objects have real weight and momentum, falling things accelerate down and bounce or roll to a stop; when a hand or body hits something there is visible contact and follow-through; anything handed over actually arrives in the other person's hands and its weight pulls them down; the number of people and objects never changes, nothing appears or disappears.
+
+SOUND: NO BGM. No music of any kind: no score, no soundtrack, no instrumental, no underscore, no ambient pad, no drone, no tone bed, no swell, no sting, no humming, no singing, no whistling, no lyrics. Only natural diegetic sounds of what is visible. A deep metal bang, the machine thudding back down, dozens of snacks clattering and crinkling, one heavy book slapping the linoleum. Authentic low-quality early-2000s camcorder microphone audio, slightly muffled, with handling noise when the operator moves. No dialogue. No subtitles.
+
+NEGATIVE PROMPT: No crumpled foil, no thin sheet metal, no cloth-like folds, no fingers pinching or gripping the metal. No open book, no phone, no white object in the girl's hands, no stack of books. No brand names or lettering on packaging. No students walking toward the camera. No black lightning, no red sparks, no electric arc, no cartoon effect lines. No broken glass. No machine falling over. No glow, no flash, no light burst, no sparks, no energy effect, no aura, no smoke puff, no lens flare, no light-up of any kind. Nobody looks into the lens or performs for the camera. No object appearing from nowhere or popping into frame. No object changing shape, melting or turning into a blob. No morphing faces. No duplicated people, no merged limbs, no extra fingers, no extra arms or legs. No blood, no injuries. No character looking directly into the camera. No cuts. No slow motion. No cartoon rendering of the real world. No text, no logos, no watermarks. No extra limbs, no merged bodies, no duplicated characters.
+
+Stable face throughout. Stable character appearance throughout. No morphing. No deformation.

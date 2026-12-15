@@ -1,0 +1,45 @@
+REFERENCES
+
+@Image1 — Exact appearance reference for Levi from the reference sheet: one real short man about 1.60 m tall, black undercut hair, cold narrow grey eyes, a blank stern face, a white headscarf, a white cloth mask over his nose and mouth, a white shirt, leather straps, white trousers, knee-high boots, holding a feather duster. Preserve 100% of the facial features, body proportions, skin and surface texture, clothing and overall identity from @Image1. Do not redesign or beautify the character. It is a physically real man in a costume in the real world with real weight, real light and real shadows. He is 1.60 metres tall, shorter than most people.
+
+FORMAT: 10 seconds / ONE CONTINUOUS SHOT / 4:3 aspect ratio / 30 FPS.
+
+STYLE: Authentic amateur home video recorded on an early-2000s consumer MiniDV camcorder by a coworker standing in the break room doorway. Low-resolution digital footage, visible compression artifacts, digital noise, slightly washed-out colors, imperfect white balance, natural motion blur, limited dynamic range and occasional exposure fluctuations, including a brief auto-exposure pump whenever the camera swings toward a bright light. Raw, unpolished documentary realism. Absolutely no modern cinematic aesthetic, no shallow depth of field, no cinematic color grading.
+
+COLOR: Flat fluorescent light or grey daylight, slightly washed-out colours. No cinematic grading.
+
+CAMERA: Entirely handheld by one real person. A coworker stands in the break room doorway 4 metres away at chest height, the door frame in the left foreground, filming at a slight diagonal: the office worker standing on the open floor in the middle of the frame, @Image1 behind the counter on the far side, the whole counter top in clear view. The operator never walks and never moves position: every zoom is an abrupt manual optical zoom from this one spot, with brief focus hunting, and every reframe is a handheld pan or whip from the same spot. Natural human camera shake and breathing sway, imperfect framing, the operator sometimes catches up with the action a beat late, abrupt manual optical zooms in and out with brief focus hunting, fast whip pans with motion blur, spontaneous reframing. No stabilization, no gimbal, no drone, no dolly, no robotic or cinematic tracking movement, no slow motion.
+
+ENVIRONMENT: A real early-2000s office break room: a counter with a coffee machine and a microwave, a laminate table, a plain spotless light-grey linoleum floor, a fridge covered in notes, window blinds.
+
+CHARACTERS: @Image1 stands behind the counter holding, at chest height in plain view, one small wooden hand brush in his right hand and one plain grey metal dustpan in his left hand. ONE office worker, an ordinary heavyset man in his fifties with a bald head, a short grey beard, round wire glasses and a plain dark green polo shirt, stands on the open floor holding one big crumbly chocolate muffin in his right hand, his left hand empty.
+
+PERFORMANCE: @Image1 is cold, precise and deadly serious about the floor. The office worker is relaxed, then frozen mid-chew, cheeks full. Nobody ever faces or looks toward the operator; their eyes stay on each other or on what they are doing.
+
+MOOD: Clean.
+
+TIMELINE:
+
+[0:00–0:02]
+
+The office worker lifts the muffin and takes one big bite. At 1.0s the side of the muffin breaks: four or five dark brown chunks and crumbs fall past his shirt, hit the floor in front of his shoes, bounce once and lie still. Behind the counter @Image1's head snaps toward the crumbs.
+
+[0:02–0:05]
+
+At 2.0s @Image1 plants his left forearm on the counter, pushes off and vaults over it in one quick move, boots first, landing on one knee beside the crumbs with a heavy thud. At the landing the camera makes an abrupt, shaky crash zoom down onto the floor: he sets the dustpan flat against the linoleum and sweeps the brown chunks into it with three fast, hard brush strokes; every chunk and every small crumb rolls into the pan and the floor is left completely clean.
+
+[0:05–0:07.5]
+
+At 5.0s the camera zooms back out fast and whips up to the office worker's face: he has stopped chewing, cheeks full, crumbs on his lips, eyes looking down at @Image1.
+
+[0:07.5–0:10]
+
+At 7.5s the camera zooms back out: @Image1, now standing in side profile close to the office worker, holds the dustpan level right under the man's chin like a plate, staring up at him. The man slowly chews once, and a single crumb drops from his mouth into the dustpan. Neither of them moves. Hold.
+
+LOGIC RULES: One muffin, one brush, one dustpan. The crumbs are solid dry cake pieces that fall straight down, bounce a little and stay where they land until the brush pushes them into the dustpan. The brush and the dustpan stay in his hands the whole time. He vaults by pushing off the counter with his arm, his weight carries him over and his knee takes the landing. The man keeps holding the muffin. Real physics throughout: hands and bodies make real contact, objects have real weight and momentum, every impact follows through and settles, nothing pops in, teleports or disappears. Object counts and sizes never change. Exactly the people described, no duplicates. Nobody is hurt.
+
+SOUND: NO BGM. No music of any kind: no score, no soundtrack, no instrumental, no underscore, no ambient pad, no drone, no tone bed, no swell, no sting, no humming, no singing, no whistling, no lyrics. Only natural diegetic sounds of what is visible. Chewing, crumbs pattering on linoleum, an arm slapping the counter, a thud of a knee on linoleum, fast stiff brush strokes, crumbs rattling in a metal dustpan, microwave hum. Authentic low-quality early-2000s camcorder microphone audio, slightly muffled, with handling noise when the operator moves. No dialogue. No subtitles.
+
+NEGATIVE PROMPT: No glow, no flash, no light burst, no sparks, no energy effects, no magic, no lens flare, no light-ups. No actor looks at, smiles at or performs for the lens. No morphing, no extra limbs, no extra fingers, no merged bodies. No resemblance of the office worker to any actor or celebrity. No feather duster. No weapons. No liquid, no stain, no smear on the floor, no dust cloud, no floating crumbs. No character looking directly into the camera. No cuts. No slow motion. No cartoon rendering of the real world. No text, no logos, no watermarks. No extra limbs, no merged bodies, no duplicated characters.
+
+Stable face throughout. Stable character appearance throughout. No morphing. No deformation.

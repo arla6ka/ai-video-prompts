@@ -1,0 +1,46 @@
+REFERENCES
+
+@Image1 — Exact appearance reference for Frieren from the reference sheet: one real petite young woman about 1.50 m tall with long pointed elf ears, long silver-white hair in two low twin tails, calm sleepy half-lidded green eyes, a white capelet with gold trim, a white tunic, black tights, brown boots, red teardrop earrings. Preserve 100% of the facial features, body proportions, skin and surface texture, clothing and overall identity from @Image1. Do not redesign or beautify the character. It is a physically real woman in a costume in the real world with real weight, real light and real shadows. She is 1.50 metres tall, shorter than everyone around her. Her elf ears and silver hair never change.
+@Image2 — Exact appearance reference for Fern from the reference sheet: one real young woman about 1.65 m tall with long straight purple hair and a butterfly hair ornament, a calm deadpan face, a long black dress with a white collar under a long white coat. Preserve 100% of the facial features, body proportions, skin and surface texture, clothing and overall identity from @Image2. Do not redesign or beautify the character. It is a physically real woman in a costume in the real world with real weight, real light and real shadows. She is 1.65 metres tall.
+
+FORMAT: 10 seconds / ONE CONTINUOUS SHOT / 4:3 aspect ratio / 30 FPS.
+
+STYLE: Authentic amateur home video recorded on an early-2000s consumer MiniDV camcorder by a shopper standing in the furniture aisle of a warehouse store. Low-resolution digital footage, visible compression artifacts, digital noise, slightly washed-out colors, imperfect white balance, natural motion blur, limited dynamic range and occasional exposure fluctuations, including a brief auto-exposure pump whenever the camera swings toward a bright light. Raw, unpolished documentary realism. Absolutely no modern cinematic aesthetic, no shallow depth of field, no cinematic color grading.
+
+COLOR: Flat fluorescent store light, warm bar tungsten or grey winter daylight, slightly washed-out colours, the silver hair and the costumes are the brightest things in frame. No cinematic grading.
+
+CAMERA: Entirely handheld by one real person. The operator stands in the furniture aisle 4 metres from the chest at chest height, the arm of a display sofa in the left foreground. The operator never walks: every change of framing is an optical zoom or a pan from the same spot. At 2.6s, the exact moment the lid snaps shut on her, the operator fires a sudden crash zoom onto the chest and her kicking boots. At 5.5s a rapid zoom back out to the wide view as @Image2 walks in. At 8.5s a fast whip pan left to the store employee, then hold. Natural human camera shake and breathing sway, imperfect framing, the operator sometimes catches up with the action a beat late, abrupt manual optical zooms in and out with brief focus hunting, fast whip pans with motion blur, spontaneous reframing. No stabilization, no gimbal, no drone, no dolly, no robotic or cinematic tracking movement, no slow motion.
+
+ENVIRONMENT: A real early-2000s warehouse club store furniture aisle: display sofas, dining sets with price signs, tall steel racks of boxed furniture, polished grey concrete floor, fluorescent lights. In the middle of the floor sits ONE old wooden treasure chest with iron bands, about 80 cm long, on four little iron feet, its lid closed. ONE store employee in a red vest leans on a pallet jack 6 metres to the left.
+
+CHARACTERS: @Image1 kneels in front of the closed chest. @Image2 stands off frame to the right and walks in later. The employee watches.
+
+PERFORMANCE: @Image1 is calm and curious and never learns. @Image2 is tired and deadpan, she has done this a hundred times. The employee stares, frozen, holding the pallet jack. Nobody performs for the camera. No exaggerated faces.
+
+MOOD: She always opens the chest.
+
+TIMELINE:
+
+[0:00–0:02.5]
+
+Wide handheld view. @Image1 kneels at the closed chest, lifts the heavy lid with both hands and leans in to look. The inside of the lid has a row of big pointed wooden teeth.
+
+[0:02.5–0:05.5]
+
+At 2.6s the lid slams down on her head and shoulders with a heavy wooden clack and pulls her in head-first, her weight tipping forward over the chest until she is in up to the waist, her legs in black tights and brown boots flipping up into the air. Crash zoom on the chest: her boots kick and scissor, the chest rocks and hops on its iron feet with every kick and scrapes across the concrete.
+
+[0:05.5–0:08.5]
+
+At 5.5s the camera zooms back out. @Image2 walks in from the right, bends, grips both of @Image1's ankles with both hands, plants her feet and leans back with her whole body weight. At 6.6s the lid jolts open and @Image1 slides out of the chest on her back in one long pull, her white capelet dragging across the polished floor, silver twin tails trailing. The lid drops shut on the empty chest.
+
+[0:08.5–0:10]
+
+Whip pan left to the employee, frozen on his pallet jack, then back: @Image1 sits up on the floor, silver hair a mess, completely calm, already looking at the chest again. @Image2 lets go and looks at the ceiling.
+
+LOGIC RULES: Exactly one chest, it keeps its size, it moves only when a kick pushes it. Exactly two women and one employee. @Image1 goes in head-first only to the waist and comes out whole, no injury. Her two legs and two boots stay attached to her body. PHYSICS: every touch is real contact, hands visibly grip and press, never hover. Bodies and objects have real weight and momentum, a fall follows through to the floor and settles. Every person and object exists from the first frame and never pops in or vanishes. Counts and sizes stay the same the whole shot.
+
+SOUND: NO BGM. No music of any kind: no score, no soundtrack, no instrumental, no underscore, no ambient pad, no drone, no tone bed, no swell, no sting, no humming, no singing, no whistling, no lyrics. Only natural diegetic sounds of what is visible. The heavy wooden clack of the lid, muffled thumps of boots kicking wood, iron feet scraping concrete, a fabric whoosh as she slides out, store hum, a pallet jack beeping far away. Authentic low-quality early-2000s camcorder microphone audio, slightly muffled, with handling noise when the operator moves. No dialogue. No subtitles.
+
+NEGATIVE PROMPT: No glow, no flash, no light burst, no lens flare, no sparkles, no magic light, no energy effects, nothing lights up. No actor ever looks at or performs for the lens. No morphing, no extra arms, legs, hands or fingers. No blood. No second chest. No talking. No character looking directly into the camera. No cuts. No slow motion. No cartoon rendering of the real world. No text, no logos, no watermarks. No extra limbs, no merged bodies, no duplicated characters.
+
+Stable face throughout. Stable character appearance throughout. No morphing. No deformation.

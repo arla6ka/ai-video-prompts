@@ -1,0 +1,46 @@
+REFERENCES
+
+@Image1 — Exact appearance reference for Frieren from the reference sheet: one real petite young woman about 1.50 m tall with long pointed elf ears, long silver-white hair in two low twin tails, calm sleepy half-lidded green eyes, a white capelet with gold trim, a white tunic, black tights, brown boots, red teardrop earrings. Preserve 100% of the facial features, body proportions, skin and surface texture, clothing and overall identity from @Image1. Do not redesign or beautify the character. It is a physically real woman in a costume in the real world with real weight, real light and real shadows. She is 1.50 metres tall, shorter than everyone around her. Her elf ears and silver hair never change.
+@Image2 — Exact appearance reference for Fern from the reference sheet: one real young woman about 1.65 m tall with long straight purple hair and a butterfly hair ornament, a calm deadpan face, a long black dress with a white collar under a long white coat. Preserve 100% of the facial features, body proportions, skin and surface texture, clothing and overall identity from @Image2. Do not redesign or beautify the character. It is a physically real woman in a costume in the real world with real weight, real light and real shadows. She is 1.65 metres tall.
+
+FORMAT: 10 seconds / ONE CONTINUOUS SHOT / 4:3 aspect ratio / 30 FPS.
+
+STYLE: Authentic amateur home video recorded on an early-2000s consumer MiniDV camcorder by a shopper standing in the mattress department. Low-resolution digital footage, visible compression artifacts, digital noise, slightly washed-out colors, imperfect white balance, natural motion blur, limited dynamic range and occasional exposure fluctuations, including a brief auto-exposure pump whenever the camera swings toward a bright light. Raw, unpolished documentary realism. Absolutely no modern cinematic aesthetic, no shallow depth of field, no cinematic color grading.
+
+COLOR: Flat fluorescent store light, warm bar tungsten or grey winter daylight, slightly washed-out colours, the silver hair and the costumes are the brightest things in frame. No cinematic grading.
+
+CAMERA: Entirely handheld by one real person. The operator stands in the aisle at the foot of the next display bed, 4 metres away at chest height, filming the bed from the side, a price sign on a stand in the right foreground. The operator never walks: every change of framing is an optical zoom or a pan from the same spot. At 3.6s, the exact moment @Image1 drops off the mattress onto the carpet, the operator fires a sudden crash zoom onto her sleeping face on the floor. At 5.4s a rapid zoom back out as she is dragged along the aisle. At 8.0s a fast whip pan left to the salesman, then hold. Natural human camera shake and breathing sway, imperfect framing, the operator sometimes catches up with the action a beat late, abrupt manual optical zooms in and out with brief focus hunting, fast whip pans with motion blur, spontaneous reframing. No stabilization, no gimbal, no drone, no dolly, no robotic or cinematic tracking movement, no slow motion.
+
+ENVIRONMENT: A real early-2000s department store mattress section: rows of display beds with white sheets and pillows, price signs on stands, grey carpet, fluorescent lights. One low display bed has a thick white duvet on it. ONE salesman, a real man in his thirties in a shirt and tie, sits at a desk 6 metres to the left typing.
+
+CHARACTERS: @Image1 is fast asleep curled up under the white duvet, both small fists clutching the far edge of the duvet under her chin. @Image2 stands at the side of the bed.
+
+PERFORMANCE: @Image1 stays deeply asleep the whole time, peaceful face. @Image2 is deadpan and done with it. The salesman glances up, then goes back to typing. Nobody performs for the camera. No exaggerated faces.
+
+MOOD: Five more minutes.
+
+TIMELINE:
+
+[0:00–0:02.5]
+
+Wide handheld view. @Image1 sleeps under the duvet, silver hair and elf ears on the pillow, fists clutching the duvet. @Image2 grabs the near corner of the duvet with both hands.
+
+[0:02.5–0:05.4]
+
+At 2.5s @Image2 yanks the duvet and walks backward pulling it. @Image1, still asleep, does not let go, so the taut duvet drags her: she slides across the mattress, over the edge, and at 3.6s drops onto the carpet with a soft thump. Crash zoom on her face on the carpet: eyes closed, still asleep, fists still holding the duvet.
+
+[0:05.4–0:08.0]
+
+At 5.4s the camera zooms back out. @Image2 keeps walking backward down the aisle hauling the duvet like a sled, @Image1 lying on it curled up and asleep, sliding along the carpet behind her.
+
+[0:08.0–0:10]
+
+Whip pan left to the salesman at his desk: he looks up, watches them slide past, then goes back to typing. Hold.
+
+LOGIC RULES: Exactly one bed, one duvet, two women, one salesman. The duvet stays one connected piece of fabric between @Image2's hands and @Image1's fists, pulled taut. @Image1 drops from the low mattress onto the carpet with real weight and is not hurt. She moves only because the duvet pulls her. PHYSICS: every touch is real contact, hands visibly grip and press, never hover. Bodies and objects have real weight and momentum, a fall follows through to the floor and settles. Every person and object exists from the first frame and never pops in or vanishes. Counts and sizes stay the same the whole shot.
+
+SOUND: NO BGM. No music of any kind: no score, no soundtrack, no instrumental, no underscore, no ambient pad, no drone, no tone bed, no swell, no sting, no humming, no singing, no whistling, no lyrics. Only natural diegetic sounds of what is visible. Store hum, the duvet whooshing, bedsprings creaking, a soft body thump on carpet, fabric hissing over carpet, a keyboard clicking. Authentic low-quality early-2000s camcorder microphone audio, slightly muffled, with handling noise when the operator moves. No dialogue. No subtitles.
+
+NEGATIVE PROMPT: No glow, no flash, no light burst, no lens flare, no sparkles, no magic light, no energy effects, nothing lights up. No actor ever looks at or performs for the lens. No morphing, no extra arms, legs, hands or fingers. No second duvet. No talking. No character looking directly into the camera. No cuts. No slow motion. No cartoon rendering of the real world. No text, no logos, no watermarks. No extra limbs, no merged bodies, no duplicated characters.
+
+Stable face throughout. Stable character appearance throughout. No morphing. No deformation.

@@ -1,0 +1,45 @@
+REFERENCES
+
+@Image1 — Exact appearance reference for the Merchant from the reference sheet: one real hunched trader about 1.75 m tall, face hidden under a purple bandana and a dark hood with only two small eyes visible in the shadow, a long dark trench coat whose inside lining holds rows of rifles and pistols strapped in place, a big canvas rucksack on his back. Preserve 100% of the facial features, body proportions, skin and surface texture, clothing and overall identity from @Image1. Do not redesign or beautify the character. It is a physically real man in a costume in the real world with real weight, real light and real shadows. He is 1.75 metres tall. His face always stays hidden in shadow under the hood.
+
+FORMAT: 10 seconds / ONE CONTINUOUS SHOT / 4:3 aspect ratio / 30 FPS.
+
+STYLE: Authentic amateur home video recorded on an early-2000s consumer MiniDV camcorder by a customer standing in front of the sale table. Low-resolution digital footage, visible compression artifacts, digital noise, slightly washed-out colors, imperfect white balance, natural motion blur, limited dynamic range and occasional exposure fluctuations, including a brief auto-exposure pump whenever the camera swings toward a bright light. Raw, unpolished documentary realism. Absolutely no modern cinematic aesthetic, no shallow depth of field, no cinematic color grading.
+
+COLOR: Flat fluorescent light or grey daylight, slightly washed-out colours, a faint greenish tint under fluorescent tubes. No cinematic grading.
+
+CAMERA: Entirely handheld by one real person. The operator stands on the driveway on the customer side of a long folding table, 3 metres away at chest height, and never leaves that spot; the edge of a table lamp stays in the left foreground for the first seconds. Every zoom is a real optical zoom from the operator's fixed spot, not a camera physically moving closer: the background stays compressed and the operator never walks. Natural human camera shake and breathing sway, imperfect framing, the operator sometimes catches up with the action a beat late, abrupt manual optical zooms in and out with brief focus hunting, fast whip pans with motion blur, spontaneous reframing. No stabilization, no gimbal, no drone, no dolly, no robotic or cinematic tracking movement, no slow motion.
+
+ENVIRONMENT: A real suburban garage sale on a grey Saturday morning: an open garage behind, one long folding table with old lamps, vinyl records, kitchenware and a box of VHS tapes, hand-written price stickers.
+
+CHARACTERS: Two rival sellers stand next to each other BEHIND the long table, 1.5 metres apart, the fronts of their bodies toward the operator, heads turned to each other. LEFT: @Image1 in his dark trench coat, closed. RIGHT: ONE grandmother of about 75, a real person with white curly hair, in a long grey knitted cardigan, closed.
+
+PERFORMANCE: @Image1 is a confident pro trader, then outclassed. The grandmother is calm, unimpressed and sharp. They look only at each other. No exaggerated faces.
+
+MOOD: What are YOU selling.
+
+TIMELINE:
+
+[0:00–0:03]
+
+Handheld view of both. On the left @Image1 grips both lapels of his heavy coat and pulls them open, showing off the rows of rifles and pistols strapped in the lining; they rattle and settle. He turns his hood to the grandmother, proud. She watches him flatly, hands on the closed edges of her cardigan.
+
+[0:03–0:06]
+
+At 3.0s the grandmother, on the right, yanks both front edges of HER OWN grey cardigan wide open with both hands. The inside of her cardigan, left and right of her flowered blouse, is lined with rows of small jam jars in elastic loops and colourful crocheted potholders, which swing and clink and settle. EXACTLY as her cardigan opens the operator does a sudden, aggressive crash zoom in on her open cardigan and her flat, proud face, the frame shaking and the focus hunting for a moment.
+
+[0:06–0:08]
+
+The operator whip pans left with motion blur to @Image1 in a medium shot: he leans over toward her, stares at the jars, then looks down at his own guns.
+
+[0:08–0:10]
+
+The operator rapidly zooms back out to both. @Image1 slowly closes his coat and bows his hood to her. She holds her cardigan open and raises her chin. The camera holds, breathing sway only.
+
+LOGIC RULES: One merchant on the left, one grandmother on the right. Guns are ONLY in his coat. Jam jars and potholders are ONLY in her cardigan, and they are already there when it opens. His coat never contains jars or knitted items. Nobody lifts, holds or points a gun. Each garment opens only because hands pull it, and hangs by gravity like real fabric. PHYSICS: every touch is real contact, hands and objects visibly touch and press before anything moves. Every object has real weight and momentum: things that fall accelerate, hit the ground, bounce once and settle; nothing floats, hovers or slides by itself. Every object stays the same size, shape and count from first frame to last and never pops in, disappears or melts. Each person is one body with two arms and two legs; nobody merges with another person or an object, and nobody is duplicated.
+
+SOUND: NO BGM. No music of any kind: no score, no soundtrack, no instrumental, no underscore, no ambient pad, no drone, no tone bed, no swell, no sting, no humming, no singing, no whistling, no lyrics. Only natural diegetic sounds of what is visible. Coat fabric rustling, metal clinking softly in straps, knitted fabric rustle, glass jars clinking, birds, a car passing. Authentic low-quality early-2000s camcorder microphone audio, slightly muffled, with handling noise when the operator moves. No dialogue. No subtitles.
+
+NEGATIVE PROMPT: No shooting. No gun in anyone's hand. No talking. No jars or knitting in his coat. No coat standing out stiffly like panels. No glow, no glowing eyes, no flash, no light burst, no lens flare, no energy, no sparks, no visual effects of any kind. Nobody looks at, poses for or performs for the lens. No object appearing out of nowhere or vanishing. No floating objects. No morphing. No extra limbs, no extra fingers, no merged limbs. No duplicate people. No blood, no gore, no injuries. No character looking directly into the camera. No cuts. No slow motion. No cartoon rendering of the real world. No text, no logos, no watermarks. No extra limbs, no merged bodies, no duplicated characters.
+
+Stable face throughout. Stable character appearance throughout. No morphing. No deformation.

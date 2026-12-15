@@ -1,0 +1,45 @@
+REFERENCES
+
+@Image1 — Exact appearance reference for the Beast from the reference sheet: one real performer about 2.30 m tall in a shaggy light-brown fur ape-like creature suit with very long arms reaching his knees and a calm bearded human-like face. Preserve 100% of the facial features, body proportions, skin and surface texture, clothing and overall identity from @Image1. Do not redesign or beautify the character. It is a physically real performer in a costume in the real world with real weight, real light and real shadows. He is 2.30 metres tall, much taller than everyone.
+
+FORMAT: 10 seconds / ONE CONTINUOUS SHOT / 4:3 aspect ratio / 30 FPS.
+
+STYLE: Authentic amateur home video recorded on an early-2000s consumer MiniDV camcorder by a parent filming through the backstop at a little-league game. Low-resolution digital footage, visible compression artifacts, digital noise, slightly washed-out colors, imperfect white balance, natural motion blur, limited dynamic range and occasional exposure fluctuations, including a brief auto-exposure pump whenever the camera swings toward a bright light. Raw, unpolished documentary realism. Absolutely no modern cinematic aesthetic, no shallow depth of field, no cinematic color grading.
+
+COLOR: Flat fluorescent light or grey daylight, slightly washed-out colours. No cinematic grading.
+
+CAMERA: Entirely handheld by one real person. A parent stands behind the chain-link backstop, 4 metres behind home plate and slightly to the first-base side, at chest height, filming at a slight diagonal with the lens already zoomed in: the kid catcher in the lower middle of the frame, the batter and umpire at the right, @Image1 on the mound in the left half, his whole body more than half the frame height, towering over everyone. Chain-link diamonds soft in the near foreground. The operator never walks and never moves position: every zoom is an abrupt manual optical zoom from this one spot, with brief focus hunting, and every reframe is a handheld pan or whip from the same spot. Natural human camera shake and breathing sway, imperfect framing, the operator sometimes catches up with the action a beat late, abrupt manual optical zooms in and out with brief focus hunting, fast whip pans with motion blur, spontaneous reframing. No stabilization, no gimbal, no drone, no dolly, no robotic or cinematic tracking movement, no slow motion.
+
+ENVIRONMENT: A real neighbourhood little-league baseball field on a grey afternoon: a chain-link backstop, a dirt infield, a chalk batter's box, a few parents on metal bleachers.
+
+CHARACTERS: @Image1 stands on the pitcher's mound holding one real white baseball in his right hand. His thick shaggy brown fur is long and loose and bounces with every move, and his big dark hands are clearly visible at the ends of both arms. ONE kid batter of about ten in a blue helmet, ONE kid catcher of about ten crouched in full catcher's gear, ONE adult umpire in black behind him.
+
+PERFORMANCE: @Image1 is calm and professional like a pro pitcher. The batter is nervous. The catcher is brave and braced. Everyone watches the ball. Nobody ever faces or looks toward the operator; their eyes stay on each other or on what they are doing.
+
+MOOD: A normal little-league game, except the pitcher.
+
+TIMELINE:
+
+[0:00–0:02.5]
+
+The catcher punches his mitt and holds it up. On the mound @Image1 turns side-on, lifts his left knee and draws his very long right arm back behind his shoulder, elbow bent, the white baseball gripped in his hand. The batter takes half a step back in the box.
+
+[0:02.5–0:05]
+
+At 2.5s @Image1 strides forward and whips the arm over. The ball stays in his hand until the arm points straight at the catcher, then leaves his fingertips and flies flat and straight as a white blur, reaching home plate in a fraction of a second and slamming into the catcher's mitt with a violent leather pop and a puff of dust. Only after the ball is in the mitt, the mitt arm is shoved back and the catcher tips backwards out of his crouch onto his back in the dirt, legs up. As he falls the camera makes an abrupt, shaky crash zoom onto him: he lies on his back with the mitt held up and the white ball inside it.
+
+[0:05–0:07.5]
+
+At 5.0s the camera zooms back out fast and whips right to the batter: he is frozen with the bat still on his shoulder, looking down at the catcher, then slowly lowers the bat. The umpire jerks a fist up for a strike.
+
+[0:07.5–0:10]
+
+At 7.5s the camera whips back left and settles wide, a little shaky. The catcher is still lying on his back holding the mitt up. On the mound @Image1 calmly holds out his long arm, palm up, waiting for the ball. Hold.
+
+LOGIC RULES: One ball. It is in his hand, then it crosses in one flat straight line, then it is inside the mitt and stays there. It never goes up into the air. The catcher falls only because the ball hits the mitt: his arm goes back first, then his body, and he lands softly and is fine. Nobody is hit by the ball. @Image1 has two arms and two legs. The fence does not break. Real physics throughout: hands and bodies make real contact, objects have real weight and momentum, every impact follows through and settles, nothing pops in, teleports or disappears. Object counts and sizes never change. Exactly the people described, no duplicates. Nobody is hurt.
+
+SOUND: NO BGM. No music of any kind: no score, no soundtrack, no instrumental, no underscore, no ambient pad, no drone, no tone bed, no swell, no sting, no humming, no singing, no whistling, no lyrics. Only natural diegetic sounds of what is visible. The whoosh of the long arm, a violent leather pop, the catcher landing in the dirt, chain-link rattling, the umpire shouting 'strike', parents gasping. Authentic low-quality early-2000s camcorder microphone audio, slightly muffled, with handling noise when the operator moves. No dialogue. No subtitles.
+
+NEGATIVE PROMPT: No glow, no flash, no light burst, no sparks, no energy effects, no magic, no lens flare, no light-ups. No actor looks at, smiles at or performs for the lens. No morphing, no extra limbs, no extra fingers, no merged bodies. No ball floating or hanging in the air, no lob, no second ball, no smoke trail, no fire on the ball, no stiff arms. No character looking directly into the camera. No cuts. No slow motion. No cartoon rendering of the real world. No text, no logos, no watermarks. No extra limbs, no merged bodies, no duplicated characters.
+
+Stable face throughout. Stable character appearance throughout. No morphing. No deformation.

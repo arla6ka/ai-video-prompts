@@ -1,0 +1,45 @@
+REFERENCES
+
+@Image1 — Exact appearance reference for the Grinch from the reference sheet: one real adult performer about 1.80 m tall, thin with long arms and long fingers, in a movie-quality full-body lime-green shaggy fur creature costume, the exact sly green face with heavy brows and a closed-mouth smile, a long curly tuft on top, a red-and-white diagonally striped necktie knotted at the collar, black boots. He is NOT carrying the candy cane from the sheet. Preserve 100% of the facial features, body proportions, skin and surface texture, clothing and overall identity from @Image1. Do not redesign or beautify the character. It is a physically real performer in a costume in the real world with real weight, real light and real shadows. He is 1.80 metres tall, taller than an average adult. He keeps his mouth closed the whole time.
+
+FORMAT: 10 seconds / ONE CONTINUOUS SHOT / 4:3 aspect ratio / 30 FPS.
+
+STYLE: Authentic amateur home video recorded on an early-2000s consumer MiniDV camcorder by a neighbour standing on the sidewalk across the street. Low-resolution digital footage, visible compression artifacts, digital noise, slightly washed-out colors, imperfect white balance, natural motion blur, limited dynamic range and occasional exposure fluctuations, including a brief auto-exposure pump whenever the camera swings toward a bright light. Raw, unpolished documentary realism. Absolutely no modern cinematic aesthetic, no shallow depth of field, no cinematic color grading.
+
+COLOR: Natural light only: blue winter dusk with warm Christmas bulbs, or warm tungsten indoor lamps, or flat grey winter daylight. Slightly washed-out colours, the lime-green fur is the most saturated thing in frame. No cinematic grading.
+
+CAMERA: Entirely handheld by one real person. The operator is a neighbour standing on the sidewalk across the street, about 15 metres from the house, at chest height; the snowy roof of a parked car stays in the bottom foreground. She starts on a wide shot of the whole front of the house. At 2.5s, the moment the first clip snaps, she crash-zooms onto the gutter and follows the rip along the roofline to the ladder. At 4.5s she zooms out fast to the wide shot and pans left after @Image1. At 7.5s she whip-pans back to the ladder, zoomed in to a medium shot of the neighbour, and holds. Every zoom is a real optical zoom of the handheld camcorder from the operator's fixed spot, never the camera physically flying toward the subject: the background stays compressed and parallel, with a brief focus hunt after each zoom lands. Natural human camera shake and breathing sway, imperfect framing, the operator sometimes catches up with the action a beat late, abrupt manual optical zooms in and out with brief focus hunting, fast whip pans with motion blur, spontaneous reframing. No stabilization, no gimbal, no drone, no dolly, no robotic or cinematic tracking movement, no slow motion.
+
+ENVIRONMENT: A real suburban American two-storey house at blue dusk in December: white siding, a dark shingle roof with a straight white gutter along the front, light snow on the lawn and roof, a driveway, a bare maple, neighbours' houses with Christmas lights along the street.
+
+CHARACTERS: ONE string of large old-fashioned multicoloured C9 Christmas bulbs runs along the whole front gutter, held by small white plastic clips, lit. ONE neighbour, a real cheerful heavy man in his fifties in a red puffy jacket, a knitted hat and work gloves, stands on an aluminium extension ladder leaned against the right end of the gutter. @Image1 stands on the front lawn below the left end of the gutter, holding the plain bare dark-green lead cable of the string, 3 metres of cable with NO bulbs on it, which hangs down from the first bulb on the gutter to his hands. There are never any bulbs in his hands or against his body, so his fur is lit only by the dim blue dusk.
+
+PERFORMANCE: @Image1 is focused and sly. The neighbour is cheerful, then completely still and deadpan. Nobody looks at the lens. No exaggerated faces, no open mouths.
+
+MOOD: He takes the lights, all of them.
+
+TIMELINE:
+
+[0:00–0:02.5]
+
+Wide on the house. The whole roofline glows with the bulbs. On the ladder at the right end, the neighbour clips the last bulb onto the gutter and pats it. @Image1 stands on the lawn below the left end, wraps the bare lead cable twice around his fist and grips it with both hands.
+
+[0:02.5–0:04.5]
+
+At 2.5s @Image1 leans his whole weight back and runs backwards across the lawn toward the street, the string snapping taut as a cable. At that exact moment the camera crash-zooms onto the gutter: the bulbs tear out of their clips one after another from left to right in a fast zipper, each white clip jerking and swinging empty, small puffs of snow knocked off the gutter. The zoom follows the rip to the ladder: at 4.0s the last section is yanked out of the neighbour's gloved hands and slides away.
+
+[0:04.5–0:07.5]
+
+At 4.5s the camera zooms out fast to the wide shot and pans left: @Image1 stumbles to a stop at the curb as the string goes slack, the whole lit string lying across the snowy lawn behind him. He slings the bare lead cable over his shoulder, turns his back and runs away down the sidewalk to the left, leaning into the weight, and the whole lit string slides off the lawn after him like a long tail, every bulb still lit, until the last bulb leaves the lawn.
+
+[0:07.5–0:10]
+
+At 7.5s the camera whip-pans back to the house, stays zoomed in and holds on the ladder in a medium shot from the knees up, the lawn out of frame: the neighbour still has both gloved hands raised to an empty gutter lined with empty white clips. He slowly lowers his hands to the ladder rails and stays there.
+
+LOGIC RULES: One house, one gutter, one string of bulbs, one neighbour on one ladder. The bulbs stay attached to the string and stay the same lit bulbs; only the clips release, pulled by the visibly taut cord. The rip travels in one direction, left to right. The string is always one continuous cable from the gutter to @Image1's hands. The neighbour never falls off the ladder. Hands and objects make real contact: fingers visibly close around what they hold, nothing hovers. Every object has real weight and momentum; falls follow through and land, and things that land bounce once and settle. Dust, ash, slush and snow puffs grow from the point of contact over about a second and settle, never pop in. Object counts and sizes stay the same from the first frame to the last. Nothing appears or vanishes.
+
+SOUND: NO BGM. No music of any kind: no score, no soundtrack, no instrumental, no underscore, no ambient pad, no drone, no tone bed, no swell, no sting, no humming, no singing, no whistling, no lyrics. Only natural diegetic sounds of what is visible. Plastic clips snapping in a fast rattling run, the light string whipping and slapping the snow, boots crunching on frozen grass, the aluminium ladder creaking, a distant dog barking. Authentic low-quality early-2000s camcorder microphone audio, slightly muffled, with handling noise when the operator moves. No dialogue. No subtitles.
+
+NEGATIVE PROMPT: No bulbs exploding, no sparks, no fire. No ladder falling. No glowing bundle of bulbs in his hands, no bright light on his chest, no unlit string. No bulbs fading, dissolving or disappearing. No talking. No glow, no flash, no light burst, no energy effect, no sparkles, no lens flare bloom, no light-up of any kind. No character looking at or performing for the lens. No hand hovering above an object without touching it. No object appearing in a hand from nowhere. No morphing, no prop changing shape. No extra limbs, no extra fingers, no merged bodies, no duplicate people, no second Grinch. No character looking directly into the camera. No cuts. No slow motion. No cartoon rendering of the real world. No text, no logos, no watermarks. No extra limbs, no merged bodies, no duplicated characters.
+
+Stable face throughout. Stable character appearance throughout. No morphing. No deformation.
